@@ -1,487 +1,547 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-11T06:12:11.357Z",
+  "generatedAt": "2026-11-30T08:43:47.641Z",
   "title": "Design System: DimplesY",
   "extensions": {
     "colorMeta": {
       "light-background": {
         "role": "neutral",
-        "displayName": "浅色 · 主画布",
-        "canonical": "#f7f9f5",
+        "displayName": "浅色 · 宣纸主画布",
+        "canonical": "#f6f1e8",
         "tonalRamp": [
-          "color-mix(in oklch, #f7f9f5 30%, black)",
-          "color-mix(in oklch, #f7f9f5 52%, black)",
-          "color-mix(in oklch, #f7f9f5 74%, black)",
-          "color-mix(in oklch, #f7f9f5 98%, black)",
-          "color-mix(in oklch, #f7f9f5 78%, white)",
-          "color-mix(in oklch, #f7f9f5 54%, white)",
-          "color-mix(in oklch, #f7f9f5 30%, white)",
-          "color-mix(in oklch, #f7f9f5 10%, white)"
+          "color-mix(in oklch, #f6f1e8 30%, black)",
+          "color-mix(in oklch, #f6f1e8 52%, black)",
+          "color-mix(in oklch, #f6f1e8 74%, black)",
+          "color-mix(in oklch, #f6f1e8 98%, black)",
+          "color-mix(in oklch, #f6f1e8 78%, white)",
+          "color-mix(in oklch, #f6f1e8 54%, white)",
+          "color-mix(in oklch, #f6f1e8 30%, white)",
+          "color-mix(in oklch, #f6f1e8 10%, white)"
+        ]
+      },
+      "light-surface": {
+        "role": "neutral",
+        "displayName": "浅色 · 扉页托底",
+        "canonical": "#efe8dc",
+        "tonalRamp": [
+          "color-mix(in oklch, #efe8dc 30%, black)",
+          "color-mix(in oklch, #efe8dc 52%, black)",
+          "color-mix(in oklch, #efe8dc 74%, black)",
+          "color-mix(in oklch, #efe8dc 98%, black)",
+          "color-mix(in oklch, #efe8dc 78%, white)",
+          "color-mix(in oklch, #efe8dc 54%, white)",
+          "color-mix(in oklch, #efe8dc 30%, white)",
+          "color-mix(in oklch, #efe8dc 10%, white)"
         ]
       },
       "light-foreground": {
         "role": "neutral",
-        "displayName": "浅色 · 主要文字",
-        "canonical": "#1a2c24",
+        "displayName": "浅色 · 松烟主要文字",
+        "canonical": "#1c1915",
         "tonalRamp": [
-          "color-mix(in oklch, #1a2c24 30%, black)",
-          "color-mix(in oklch, #1a2c24 52%, black)",
-          "color-mix(in oklch, #1a2c24 74%, black)",
-          "color-mix(in oklch, #1a2c24 98%, black)",
-          "color-mix(in oklch, #1a2c24 78%, white)",
-          "color-mix(in oklch, #1a2c24 54%, white)",
-          "color-mix(in oklch, #1a2c24 30%, white)",
-          "color-mix(in oklch, #1a2c24 10%, white)"
+          "color-mix(in oklch, #1c1915 30%, black)",
+          "color-mix(in oklch, #1c1915 52%, black)",
+          "color-mix(in oklch, #1c1915 74%, black)",
+          "color-mix(in oklch, #1c1915 98%, black)",
+          "color-mix(in oklch, #1c1915 78%, white)",
+          "color-mix(in oklch, #1c1915 54%, white)",
+          "color-mix(in oklch, #1c1915 30%, white)",
+          "color-mix(in oklch, #1c1915 10%, white)"
         ]
       },
       "light-sidebar": {
         "role": "neutral",
-        "displayName": "浅色 · 侧栏",
-        "canonical": "#edf2e9",
+        "displayName": "浅色 · 浅米纸面",
+        "canonical": "#eee7da",
         "tonalRamp": [
-          "color-mix(in oklch, #edf2e9 30%, black)",
-          "color-mix(in oklch, #edf2e9 52%, black)",
-          "color-mix(in oklch, #edf2e9 74%, black)",
-          "color-mix(in oklch, #edf2e9 98%, black)",
-          "color-mix(in oklch, #edf2e9 78%, white)",
-          "color-mix(in oklch, #edf2e9 54%, white)",
-          "color-mix(in oklch, #edf2e9 30%, white)",
-          "color-mix(in oklch, #edf2e9 10%, white)"
+          "color-mix(in oklch, #eee7da 30%, black)",
+          "color-mix(in oklch, #eee7da 52%, black)",
+          "color-mix(in oklch, #eee7da 74%, black)",
+          "color-mix(in oklch, #eee7da 98%, black)",
+          "color-mix(in oklch, #eee7da 78%, white)",
+          "color-mix(in oklch, #eee7da 54%, white)",
+          "color-mix(in oklch, #eee7da 30%, white)",
+          "color-mix(in oklch, #eee7da 10%, white)"
         ]
       },
       "light-muted": {
         "role": "neutral",
-        "displayName": "浅色 · 灰绿辅助文字",
-        "canonical": "#52645b",
+        "displayName": "浅色 · 褐灰辅助文字",
+        "canonical": "#635b50",
         "tonalRamp": [
-          "color-mix(in oklch, #52645b 30%, black)",
-          "color-mix(in oklch, #52645b 52%, black)",
-          "color-mix(in oklch, #52645b 74%, black)",
-          "color-mix(in oklch, #52645b 98%, black)",
-          "color-mix(in oklch, #52645b 78%, white)",
-          "color-mix(in oklch, #52645b 54%, white)",
-          "color-mix(in oklch, #52645b 30%, white)",
-          "color-mix(in oklch, #52645b 10%, white)"
+          "color-mix(in oklch, #635b50 30%, black)",
+          "color-mix(in oklch, #635b50 52%, black)",
+          "color-mix(in oklch, #635b50 74%, black)",
+          "color-mix(in oklch, #635b50 98%, black)",
+          "color-mix(in oklch, #635b50 78%, white)",
+          "color-mix(in oklch, #635b50 54%, white)",
+          "color-mix(in oklch, #635b50 30%, white)",
+          "color-mix(in oklch, #635b50 10%, white)"
         ]
       },
       "light-accent": {
         "role": "primary",
-        "displayName": "浅色 · 强调绿",
-        "canonical": "#385f1c",
+        "displayName": "浅色 · 印泥赭石强调",
+        "canonical": "#9e532b",
         "tonalRamp": [
-          "color-mix(in oklch, #385f1c 30%, black)",
-          "color-mix(in oklch, #385f1c 52%, black)",
-          "color-mix(in oklch, #385f1c 74%, black)",
-          "color-mix(in oklch, #385f1c 98%, black)",
-          "color-mix(in oklch, #385f1c 78%, white)",
-          "color-mix(in oklch, #385f1c 54%, white)",
-          "color-mix(in oklch, #385f1c 30%, white)",
-          "color-mix(in oklch, #385f1c 10%, white)"
+          "color-mix(in oklch, #9e532b 30%, black)",
+          "color-mix(in oklch, #9e532b 52%, black)",
+          "color-mix(in oklch, #9e532b 74%, black)",
+          "color-mix(in oklch, #9e532b 98%, black)",
+          "color-mix(in oklch, #9e532b 78%, white)",
+          "color-mix(in oklch, #9e532b 54%, white)",
+          "color-mix(in oklch, #9e532b 30%, white)",
+          "color-mix(in oklch, #9e532b 10%, white)"
         ]
       },
       "light-active": {
         "role": "primary",
-        "displayName": "浅色 · 选中底色",
-        "canonical": "#d8ecb7",
+        "displayName": "浅色 · 墨印选中底色",
+        "canonical": "#1c1915",
         "tonalRamp": [
-          "color-mix(in oklch, #d8ecb7 30%, black)",
-          "color-mix(in oklch, #d8ecb7 52%, black)",
-          "color-mix(in oklch, #d8ecb7 74%, black)",
-          "color-mix(in oklch, #d8ecb7 98%, black)",
-          "color-mix(in oklch, #d8ecb7 78%, white)",
-          "color-mix(in oklch, #d8ecb7 54%, white)",
-          "color-mix(in oklch, #d8ecb7 30%, white)",
-          "color-mix(in oklch, #d8ecb7 10%, white)"
+          "color-mix(in oklch, #1c1915 30%, black)",
+          "color-mix(in oklch, #1c1915 52%, black)",
+          "color-mix(in oklch, #1c1915 74%, black)",
+          "color-mix(in oklch, #1c1915 98%, black)",
+          "color-mix(in oklch, #1c1915 78%, white)",
+          "color-mix(in oklch, #1c1915 54%, white)",
+          "color-mix(in oklch, #1c1915 30%, white)",
+          "color-mix(in oklch, #1c1915 10%, white)"
         ]
       },
       "light-active-text": {
         "role": "primary",
-        "displayName": "浅色 · 选中墨色",
-        "canonical": "#1d3416",
+        "displayName": "浅色 · 选中反白",
+        "canonical": "#f6f1e8",
         "tonalRamp": [
-          "color-mix(in oklch, #1d3416 30%, black)",
-          "color-mix(in oklch, #1d3416 52%, black)",
-          "color-mix(in oklch, #1d3416 74%, black)",
-          "color-mix(in oklch, #1d3416 98%, black)",
-          "color-mix(in oklch, #1d3416 78%, white)",
-          "color-mix(in oklch, #1d3416 54%, white)",
-          "color-mix(in oklch, #1d3416 30%, white)",
-          "color-mix(in oklch, #1d3416 10%, white)"
+          "color-mix(in oklch, #f6f1e8 30%, black)",
+          "color-mix(in oklch, #f6f1e8 52%, black)",
+          "color-mix(in oklch, #f6f1e8 74%, black)",
+          "color-mix(in oklch, #f6f1e8 98%, black)",
+          "color-mix(in oklch, #f6f1e8 78%, white)",
+          "color-mix(in oklch, #f6f1e8 54%, white)",
+          "color-mix(in oklch, #f6f1e8 30%, white)",
+          "color-mix(in oklch, #f6f1e8 10%, white)"
         ]
       },
       "light-rule": {
         "role": "neutral",
         "displayName": "浅色 · 分隔细线",
-        "canonical": "#cbd6cd",
+        "canonical": "#ddd4c5",
         "tonalRamp": [
-          "color-mix(in oklch, #cbd6cd 30%, black)",
-          "color-mix(in oklch, #cbd6cd 52%, black)",
-          "color-mix(in oklch, #cbd6cd 74%, black)",
-          "color-mix(in oklch, #cbd6cd 98%, black)",
-          "color-mix(in oklch, #cbd6cd 78%, white)",
-          "color-mix(in oklch, #cbd6cd 54%, white)",
-          "color-mix(in oklch, #cbd6cd 30%, white)",
-          "color-mix(in oklch, #cbd6cd 10%, white)"
+          "color-mix(in oklch, #ddd4c5 30%, black)",
+          "color-mix(in oklch, #ddd4c5 52%, black)",
+          "color-mix(in oklch, #ddd4c5 74%, black)",
+          "color-mix(in oklch, #ddd4c5 98%, black)",
+          "color-mix(in oklch, #ddd4c5 78%, white)",
+          "color-mix(in oklch, #ddd4c5 54%, white)",
+          "color-mix(in oklch, #ddd4c5 30%, white)",
+          "color-mix(in oklch, #ddd4c5 10%, white)"
+        ]
+      },
+      "light-rule-strong": {
+        "role": "neutral",
+        "displayName": "浅色 · 刊头重线",
+        "canonical": "#c5b8a4",
+        "tonalRamp": [
+          "color-mix(in oklch, #c5b8a4 30%, black)",
+          "color-mix(in oklch, #c5b8a4 52%, black)",
+          "color-mix(in oklch, #c5b8a4 74%, black)",
+          "color-mix(in oklch, #c5b8a4 98%, black)",
+          "color-mix(in oklch, #c5b8a4 78%, white)",
+          "color-mix(in oklch, #c5b8a4 54%, white)",
+          "color-mix(in oklch, #c5b8a4 30%, white)",
+          "color-mix(in oklch, #c5b8a4 10%, white)"
         ]
       },
       "light-code": {
         "role": "neutral",
-        "displayName": "浅色 · 代码底色",
-        "canonical": "#eaf0e5",
+        "displayName": "浅色 · 羊皮纸代码底",
+        "canonical": "#ede5d7",
         "tonalRamp": [
-          "color-mix(in oklch, #eaf0e5 30%, black)",
-          "color-mix(in oklch, #eaf0e5 52%, black)",
-          "color-mix(in oklch, #eaf0e5 74%, black)",
-          "color-mix(in oklch, #eaf0e5 98%, black)",
-          "color-mix(in oklch, #eaf0e5 78%, white)",
-          "color-mix(in oklch, #eaf0e5 54%, white)",
-          "color-mix(in oklch, #eaf0e5 30%, white)",
-          "color-mix(in oklch, #eaf0e5 10%, white)"
+          "color-mix(in oklch, #ede5d7 30%, black)",
+          "color-mix(in oklch, #ede5d7 52%, black)",
+          "color-mix(in oklch, #ede5d7 74%, black)",
+          "color-mix(in oklch, #ede5d7 98%, black)",
+          "color-mix(in oklch, #ede5d7 78%, white)",
+          "color-mix(in oklch, #ede5d7 54%, white)",
+          "color-mix(in oklch, #ede5d7 30%, white)",
+          "color-mix(in oklch, #ede5d7 10%, white)"
         ]
       },
       "light-hover": {
         "role": "neutral",
-        "displayName": "浅色 · 悬停底色",
-        "canonical": "#edf3e8",
+        "displayName": "浅色 · 悬停纸面",
+        "canonical": "#eae1d1",
         "tonalRamp": [
-          "color-mix(in oklch, #edf3e8 30%, black)",
-          "color-mix(in oklch, #edf3e8 52%, black)",
-          "color-mix(in oklch, #edf3e8 74%, black)",
-          "color-mix(in oklch, #edf3e8 98%, black)",
-          "color-mix(in oklch, #edf3e8 78%, white)",
-          "color-mix(in oklch, #edf3e8 54%, white)",
-          "color-mix(in oklch, #edf3e8 30%, white)",
-          "color-mix(in oklch, #edf3e8 10%, white)"
+          "color-mix(in oklch, #eae1d1 30%, black)",
+          "color-mix(in oklch, #eae1d1 52%, black)",
+          "color-mix(in oklch, #eae1d1 74%, black)",
+          "color-mix(in oklch, #eae1d1 98%, black)",
+          "color-mix(in oklch, #eae1d1 78%, white)",
+          "color-mix(in oklch, #eae1d1 54%, white)",
+          "color-mix(in oklch, #eae1d1 30%, white)",
+          "color-mix(in oklch, #eae1d1 10%, white)"
         ]
       },
       "light-syntax-comment": {
         "role": "neutral",
         "displayName": "浅色 · syntax-comment",
-        "canonical": "#5c7062",
+        "canonical": "#766d60",
         "tonalRamp": [
-          "color-mix(in oklch, #5c7062 30%, black)",
-          "color-mix(in oklch, #5c7062 52%, black)",
-          "color-mix(in oklch, #5c7062 74%, black)",
-          "color-mix(in oklch, #5c7062 98%, black)",
-          "color-mix(in oklch, #5c7062 78%, white)",
-          "color-mix(in oklch, #5c7062 54%, white)",
-          "color-mix(in oklch, #5c7062 30%, white)",
-          "color-mix(in oklch, #5c7062 10%, white)"
+          "color-mix(in oklch, #766d60 30%, black)",
+          "color-mix(in oklch, #766d60 52%, black)",
+          "color-mix(in oklch, #766d60 74%, black)",
+          "color-mix(in oklch, #766d60 98%, black)",
+          "color-mix(in oklch, #766d60 78%, white)",
+          "color-mix(in oklch, #766d60 54%, white)",
+          "color-mix(in oklch, #766d60 30%, white)",
+          "color-mix(in oklch, #766d60 10%, white)"
         ]
       },
       "light-syntax-keyword": {
         "role": "neutral",
         "displayName": "浅色 · syntax-keyword",
-        "canonical": "#7945a7",
+        "canonical": "#8b4520",
         "tonalRamp": [
-          "color-mix(in oklch, #7945a7 30%, black)",
-          "color-mix(in oklch, #7945a7 52%, black)",
-          "color-mix(in oklch, #7945a7 74%, black)",
-          "color-mix(in oklch, #7945a7 98%, black)",
-          "color-mix(in oklch, #7945a7 78%, white)",
-          "color-mix(in oklch, #7945a7 54%, white)",
-          "color-mix(in oklch, #7945a7 30%, white)",
-          "color-mix(in oklch, #7945a7 10%, white)"
+          "color-mix(in oklch, #8b4520 30%, black)",
+          "color-mix(in oklch, #8b4520 52%, black)",
+          "color-mix(in oklch, #8b4520 74%, black)",
+          "color-mix(in oklch, #8b4520 98%, black)",
+          "color-mix(in oklch, #8b4520 78%, white)",
+          "color-mix(in oklch, #8b4520 54%, white)",
+          "color-mix(in oklch, #8b4520 30%, white)",
+          "color-mix(in oklch, #8b4520 10%, white)"
         ]
       },
       "light-syntax-string": {
         "role": "neutral",
         "displayName": "浅色 · syntax-string",
-        "canonical": "#2c6734",
+        "canonical": "#3a643d",
         "tonalRamp": [
-          "color-mix(in oklch, #2c6734 30%, black)",
-          "color-mix(in oklch, #2c6734 52%, black)",
-          "color-mix(in oklch, #2c6734 74%, black)",
-          "color-mix(in oklch, #2c6734 98%, black)",
-          "color-mix(in oklch, #2c6734 78%, white)",
-          "color-mix(in oklch, #2c6734 54%, white)",
-          "color-mix(in oklch, #2c6734 30%, white)",
-          "color-mix(in oklch, #2c6734 10%, white)"
+          "color-mix(in oklch, #3a643d 30%, black)",
+          "color-mix(in oklch, #3a643d 52%, black)",
+          "color-mix(in oklch, #3a643d 74%, black)",
+          "color-mix(in oklch, #3a643d 98%, black)",
+          "color-mix(in oklch, #3a643d 78%, white)",
+          "color-mix(in oklch, #3a643d 54%, white)",
+          "color-mix(in oklch, #3a643d 30%, white)",
+          "color-mix(in oklch, #3a643d 10%, white)"
         ]
       },
       "light-syntax-function": {
         "role": "neutral",
         "displayName": "浅色 · syntax-function",
-        "canonical": "#175f8b",
+        "canonical": "#235a78",
         "tonalRamp": [
-          "color-mix(in oklch, #175f8b 30%, black)",
-          "color-mix(in oklch, #175f8b 52%, black)",
-          "color-mix(in oklch, #175f8b 74%, black)",
-          "color-mix(in oklch, #175f8b 98%, black)",
-          "color-mix(in oklch, #175f8b 78%, white)",
-          "color-mix(in oklch, #175f8b 54%, white)",
-          "color-mix(in oklch, #175f8b 30%, white)",
-          "color-mix(in oklch, #175f8b 10%, white)"
+          "color-mix(in oklch, #235a78 30%, black)",
+          "color-mix(in oklch, #235a78 52%, black)",
+          "color-mix(in oklch, #235a78 74%, black)",
+          "color-mix(in oklch, #235a78 98%, black)",
+          "color-mix(in oklch, #235a78 78%, white)",
+          "color-mix(in oklch, #235a78 54%, white)",
+          "color-mix(in oklch, #235a78 30%, white)",
+          "color-mix(in oklch, #235a78 10%, white)"
         ]
       },
       "light-syntax-number": {
         "role": "neutral",
         "displayName": "浅色 · syntax-number",
-        "canonical": "#99521d",
+        "canonical": "#9f4722",
         "tonalRamp": [
-          "color-mix(in oklch, #99521d 30%, black)",
-          "color-mix(in oklch, #99521d 52%, black)",
-          "color-mix(in oklch, #99521d 74%, black)",
-          "color-mix(in oklch, #99521d 98%, black)",
-          "color-mix(in oklch, #99521d 78%, white)",
-          "color-mix(in oklch, #99521d 54%, white)",
-          "color-mix(in oklch, #99521d 30%, white)",
-          "color-mix(in oklch, #99521d 10%, white)"
+          "color-mix(in oklch, #9f4722 30%, black)",
+          "color-mix(in oklch, #9f4722 52%, black)",
+          "color-mix(in oklch, #9f4722 74%, black)",
+          "color-mix(in oklch, #9f4722 98%, black)",
+          "color-mix(in oklch, #9f4722 78%, white)",
+          "color-mix(in oklch, #9f4722 54%, white)",
+          "color-mix(in oklch, #9f4722 30%, white)",
+          "color-mix(in oklch, #9f4722 10%, white)"
         ]
       },
       "light-syntax-property": {
         "role": "neutral",
         "displayName": "浅色 · syntax-property",
-        "canonical": "#8d3d53",
+        "canonical": "#7d3e57",
         "tonalRamp": [
-          "color-mix(in oklch, #8d3d53 30%, black)",
-          "color-mix(in oklch, #8d3d53 52%, black)",
-          "color-mix(in oklch, #8d3d53 74%, black)",
-          "color-mix(in oklch, #8d3d53 98%, black)",
-          "color-mix(in oklch, #8d3d53 78%, white)",
-          "color-mix(in oklch, #8d3d53 54%, white)",
-          "color-mix(in oklch, #8d3d53 30%, white)",
-          "color-mix(in oklch, #8d3d53 10%, white)"
+          "color-mix(in oklch, #7d3e57 30%, black)",
+          "color-mix(in oklch, #7d3e57 52%, black)",
+          "color-mix(in oklch, #7d3e57 74%, black)",
+          "color-mix(in oklch, #7d3e57 98%, black)",
+          "color-mix(in oklch, #7d3e57 78%, white)",
+          "color-mix(in oklch, #7d3e57 54%, white)",
+          "color-mix(in oklch, #7d3e57 30%, white)",
+          "color-mix(in oklch, #7d3e57 10%, white)"
         ]
       },
       "dark-background": {
         "role": "neutral",
-        "displayName": "深色 · 主画布",
-        "canonical": "#132324",
+        "displayName": "深色 · 深夜墨纸画布",
+        "canonical": "#10100e",
         "tonalRamp": [
-          "color-mix(in oklch, #132324 30%, black)",
-          "color-mix(in oklch, #132324 52%, black)",
-          "color-mix(in oklch, #132324 74%, black)",
-          "color-mix(in oklch, #132324 98%, black)",
-          "color-mix(in oklch, #132324 78%, white)",
-          "color-mix(in oklch, #132324 54%, white)",
-          "color-mix(in oklch, #132324 30%, white)",
-          "color-mix(in oklch, #132324 10%, white)"
+          "color-mix(in oklch, #10100e 30%, black)",
+          "color-mix(in oklch, #10100e 52%, black)",
+          "color-mix(in oklch, #10100e 74%, black)",
+          "color-mix(in oklch, #10100e 98%, black)",
+          "color-mix(in oklch, #10100e 78%, white)",
+          "color-mix(in oklch, #10100e 54%, white)",
+          "color-mix(in oklch, #10100e 30%, white)",
+          "color-mix(in oklch, #10100e 10%, white)"
+        ]
+      },
+      "dark-surface": {
+        "role": "neutral",
+        "displayName": "深色 · 扉页托底",
+        "canonical": "#171613",
+        "tonalRamp": [
+          "color-mix(in oklch, #171613 30%, black)",
+          "color-mix(in oklch, #171613 52%, black)",
+          "color-mix(in oklch, #171613 74%, black)",
+          "color-mix(in oklch, #171613 98%, black)",
+          "color-mix(in oklch, #171613 78%, white)",
+          "color-mix(in oklch, #171613 54%, white)",
+          "color-mix(in oklch, #171613 30%, white)",
+          "color-mix(in oklch, #171613 10%, white)"
         ]
       },
       "dark-foreground": {
         "role": "neutral",
-        "displayName": "深色 · 主要文字",
-        "canonical": "#e6eee8",
+        "displayName": "深色 · 骨白暖墨文字",
+        "canonical": "#f2ede4",
         "tonalRamp": [
-          "color-mix(in oklch, #e6eee8 30%, black)",
-          "color-mix(in oklch, #e6eee8 52%, black)",
-          "color-mix(in oklch, #e6eee8 74%, black)",
-          "color-mix(in oklch, #e6eee8 98%, black)",
-          "color-mix(in oklch, #e6eee8 78%, white)",
-          "color-mix(in oklch, #e6eee8 54%, white)",
-          "color-mix(in oklch, #e6eee8 30%, white)",
-          "color-mix(in oklch, #e6eee8 10%, white)"
+          "color-mix(in oklch, #f2ede4 30%, black)",
+          "color-mix(in oklch, #f2ede4 52%, black)",
+          "color-mix(in oklch, #f2ede4 74%, black)",
+          "color-mix(in oklch, #f2ede4 98%, black)",
+          "color-mix(in oklch, #f2ede4 78%, white)",
+          "color-mix(in oklch, #f2ede4 54%, white)",
+          "color-mix(in oklch, #f2ede4 30%, white)",
+          "color-mix(in oklch, #f2ede4 10%, white)"
         ]
       },
       "dark-sidebar": {
         "role": "neutral",
-        "displayName": "深色 · 侧栏",
-        "canonical": "#0c1b1c",
+        "displayName": "深色 · 次级墨面",
+        "canonical": "#141310",
         "tonalRamp": [
-          "color-mix(in oklch, #0c1b1c 30%, black)",
-          "color-mix(in oklch, #0c1b1c 52%, black)",
-          "color-mix(in oklch, #0c1b1c 74%, black)",
-          "color-mix(in oklch, #0c1b1c 98%, black)",
-          "color-mix(in oklch, #0c1b1c 78%, white)",
-          "color-mix(in oklch, #0c1b1c 54%, white)",
-          "color-mix(in oklch, #0c1b1c 30%, white)",
-          "color-mix(in oklch, #0c1b1c 10%, white)"
+          "color-mix(in oklch, #141310 30%, black)",
+          "color-mix(in oklch, #141310 52%, black)",
+          "color-mix(in oklch, #141310 74%, black)",
+          "color-mix(in oklch, #141310 98%, black)",
+          "color-mix(in oklch, #141310 78%, white)",
+          "color-mix(in oklch, #141310 54%, white)",
+          "color-mix(in oklch, #141310 30%, white)",
+          "color-mix(in oklch, #141310 10%, white)"
         ]
       },
       "dark-muted": {
         "role": "neutral",
-        "displayName": "深色 · 灰绿辅助文字",
-        "canonical": "#a6b9b1",
+        "displayName": "深色 · 暖灰石辅助文字",
+        "canonical": "#9d9588",
         "tonalRamp": [
-          "color-mix(in oklch, #a6b9b1 30%, black)",
-          "color-mix(in oklch, #a6b9b1 52%, black)",
-          "color-mix(in oklch, #a6b9b1 74%, black)",
-          "color-mix(in oklch, #a6b9b1 98%, black)",
-          "color-mix(in oklch, #a6b9b1 78%, white)",
-          "color-mix(in oklch, #a6b9b1 54%, white)",
-          "color-mix(in oklch, #a6b9b1 30%, white)",
-          "color-mix(in oklch, #a6b9b1 10%, white)"
+          "color-mix(in oklch, #9d9588 30%, black)",
+          "color-mix(in oklch, #9d9588 52%, black)",
+          "color-mix(in oklch, #9d9588 74%, black)",
+          "color-mix(in oklch, #9d9588 98%, black)",
+          "color-mix(in oklch, #9d9588 78%, white)",
+          "color-mix(in oklch, #9d9588 54%, white)",
+          "color-mix(in oklch, #9d9588 30%, white)",
+          "color-mix(in oklch, #9d9588 10%, white)"
         ]
       },
       "dark-accent": {
         "role": "primary",
-        "displayName": "深色 · 强调绿",
-        "canonical": "#c6ea81",
+        "displayName": "深色 · 古铜金强调",
+        "canonical": "#d4a359",
         "tonalRamp": [
-          "color-mix(in oklch, #c6ea81 30%, black)",
-          "color-mix(in oklch, #c6ea81 52%, black)",
-          "color-mix(in oklch, #c6ea81 74%, black)",
-          "color-mix(in oklch, #c6ea81 98%, black)",
-          "color-mix(in oklch, #c6ea81 78%, white)",
-          "color-mix(in oklch, #c6ea81 54%, white)",
-          "color-mix(in oklch, #c6ea81 30%, white)",
-          "color-mix(in oklch, #c6ea81 10%, white)"
+          "color-mix(in oklch, #d4a359 30%, black)",
+          "color-mix(in oklch, #d4a359 52%, black)",
+          "color-mix(in oklch, #d4a359 74%, black)",
+          "color-mix(in oklch, #d4a359 98%, black)",
+          "color-mix(in oklch, #d4a359 78%, white)",
+          "color-mix(in oklch, #d4a359 54%, white)",
+          "color-mix(in oklch, #d4a359 30%, white)",
+          "color-mix(in oklch, #d4a359 10%, white)"
         ]
       },
       "dark-active": {
         "role": "primary",
-        "displayName": "深色 · 选中底色",
-        "canonical": "#c6ea81",
+        "displayName": "深色 · 古铜金选中底色",
+        "canonical": "#d4a359",
         "tonalRamp": [
-          "color-mix(in oklch, #c6ea81 30%, black)",
-          "color-mix(in oklch, #c6ea81 52%, black)",
-          "color-mix(in oklch, #c6ea81 74%, black)",
-          "color-mix(in oklch, #c6ea81 98%, black)",
-          "color-mix(in oklch, #c6ea81 78%, white)",
-          "color-mix(in oklch, #c6ea81 54%, white)",
-          "color-mix(in oklch, #c6ea81 30%, white)",
-          "color-mix(in oklch, #c6ea81 10%, white)"
+          "color-mix(in oklch, #d4a359 30%, black)",
+          "color-mix(in oklch, #d4a359 52%, black)",
+          "color-mix(in oklch, #d4a359 74%, black)",
+          "color-mix(in oklch, #d4a359 98%, black)",
+          "color-mix(in oklch, #d4a359 78%, white)",
+          "color-mix(in oklch, #d4a359 54%, white)",
+          "color-mix(in oklch, #d4a359 30%, white)",
+          "color-mix(in oklch, #d4a359 10%, white)"
         ]
       },
       "dark-active-text": {
         "role": "primary",
         "displayName": "深色 · 选中墨色",
-        "canonical": "#162721",
+        "canonical": "#10100e",
         "tonalRamp": [
-          "color-mix(in oklch, #162721 30%, black)",
-          "color-mix(in oklch, #162721 52%, black)",
-          "color-mix(in oklch, #162721 74%, black)",
-          "color-mix(in oklch, #162721 98%, black)",
-          "color-mix(in oklch, #162721 78%, white)",
-          "color-mix(in oklch, #162721 54%, white)",
-          "color-mix(in oklch, #162721 30%, white)",
-          "color-mix(in oklch, #162721 10%, white)"
+          "color-mix(in oklch, #10100e 30%, black)",
+          "color-mix(in oklch, #10100e 52%, black)",
+          "color-mix(in oklch, #10100e 74%, black)",
+          "color-mix(in oklch, #10100e 98%, black)",
+          "color-mix(in oklch, #10100e 78%, white)",
+          "color-mix(in oklch, #10100e 54%, white)",
+          "color-mix(in oklch, #10100e 30%, white)",
+          "color-mix(in oklch, #10100e 10%, white)"
         ]
       },
       "dark-rule": {
         "role": "neutral",
         "displayName": "深色 · 分隔细线",
-        "canonical": "#344546",
+        "canonical": "#2a2722",
         "tonalRamp": [
-          "color-mix(in oklch, #344546 30%, black)",
-          "color-mix(in oklch, #344546 52%, black)",
-          "color-mix(in oklch, #344546 74%, black)",
-          "color-mix(in oklch, #344546 98%, black)",
-          "color-mix(in oklch, #344546 78%, white)",
-          "color-mix(in oklch, #344546 54%, white)",
-          "color-mix(in oklch, #344546 30%, white)",
-          "color-mix(in oklch, #344546 10%, white)"
+          "color-mix(in oklch, #2a2722 30%, black)",
+          "color-mix(in oklch, #2a2722 52%, black)",
+          "color-mix(in oklch, #2a2722 74%, black)",
+          "color-mix(in oklch, #2a2722 98%, black)",
+          "color-mix(in oklch, #2a2722 78%, white)",
+          "color-mix(in oklch, #2a2722 54%, white)",
+          "color-mix(in oklch, #2a2722 30%, white)",
+          "color-mix(in oklch, #2a2722 10%, white)"
+        ]
+      },
+      "dark-rule-strong": {
+        "role": "neutral",
+        "displayName": "深色 · 刊头重线",
+        "canonical": "#413c34",
+        "tonalRamp": [
+          "color-mix(in oklch, #413c34 30%, black)",
+          "color-mix(in oklch, #413c34 52%, black)",
+          "color-mix(in oklch, #413c34 74%, black)",
+          "color-mix(in oklch, #413c34 98%, black)",
+          "color-mix(in oklch, #413c34 78%, white)",
+          "color-mix(in oklch, #413c34 54%, white)",
+          "color-mix(in oklch, #413c34 30%, white)",
+          "color-mix(in oklch, #413c34 10%, white)"
         ]
       },
       "dark-code": {
         "role": "neutral",
-        "displayName": "深色 · 代码底色",
-        "canonical": "#0e1d1e",
+        "displayName": "深色 · 代码墨底",
+        "canonical": "#161512",
         "tonalRamp": [
-          "color-mix(in oklch, #0e1d1e 30%, black)",
-          "color-mix(in oklch, #0e1d1e 52%, black)",
-          "color-mix(in oklch, #0e1d1e 74%, black)",
-          "color-mix(in oklch, #0e1d1e 98%, black)",
-          "color-mix(in oklch, #0e1d1e 78%, white)",
-          "color-mix(in oklch, #0e1d1e 54%, white)",
-          "color-mix(in oklch, #0e1d1e 30%, white)",
-          "color-mix(in oklch, #0e1d1e 10%, white)"
+          "color-mix(in oklch, #161512 30%, black)",
+          "color-mix(in oklch, #161512 52%, black)",
+          "color-mix(in oklch, #161512 74%, black)",
+          "color-mix(in oklch, #161512 98%, black)",
+          "color-mix(in oklch, #161512 78%, white)",
+          "color-mix(in oklch, #161512 54%, white)",
+          "color-mix(in oklch, #161512 30%, white)",
+          "color-mix(in oklch, #161512 10%, white)"
         ]
       },
       "dark-hover": {
         "role": "neutral",
         "displayName": "深色 · 悬停底色",
-        "canonical": "#1b2d2c",
+        "canonical": "#1e1c18",
         "tonalRamp": [
-          "color-mix(in oklch, #1b2d2c 30%, black)",
-          "color-mix(in oklch, #1b2d2c 52%, black)",
-          "color-mix(in oklch, #1b2d2c 74%, black)",
-          "color-mix(in oklch, #1b2d2c 98%, black)",
-          "color-mix(in oklch, #1b2d2c 78%, white)",
-          "color-mix(in oklch, #1b2d2c 54%, white)",
-          "color-mix(in oklch, #1b2d2c 30%, white)",
-          "color-mix(in oklch, #1b2d2c 10%, white)"
+          "color-mix(in oklch, #1e1c18 30%, black)",
+          "color-mix(in oklch, #1e1c18 52%, black)",
+          "color-mix(in oklch, #1e1c18 74%, black)",
+          "color-mix(in oklch, #1e1c18 98%, black)",
+          "color-mix(in oklch, #1e1c18 78%, white)",
+          "color-mix(in oklch, #1e1c18 54%, white)",
+          "color-mix(in oklch, #1e1c18 30%, white)",
+          "color-mix(in oklch, #1e1c18 10%, white)"
         ]
       },
       "dark-syntax-comment": {
         "role": "neutral",
         "displayName": "深色 · syntax-comment",
-        "canonical": "#91a69b",
+        "canonical": "#877f72",
         "tonalRamp": [
-          "color-mix(in oklch, #91a69b 30%, black)",
-          "color-mix(in oklch, #91a69b 52%, black)",
-          "color-mix(in oklch, #91a69b 74%, black)",
-          "color-mix(in oklch, #91a69b 98%, black)",
-          "color-mix(in oklch, #91a69b 78%, white)",
-          "color-mix(in oklch, #91a69b 54%, white)",
-          "color-mix(in oklch, #91a69b 30%, white)",
-          "color-mix(in oklch, #91a69b 10%, white)"
+          "color-mix(in oklch, #877f72 30%, black)",
+          "color-mix(in oklch, #877f72 52%, black)",
+          "color-mix(in oklch, #877f72 74%, black)",
+          "color-mix(in oklch, #877f72 98%, black)",
+          "color-mix(in oklch, #877f72 78%, white)",
+          "color-mix(in oklch, #877f72 54%, white)",
+          "color-mix(in oklch, #877f72 30%, white)",
+          "color-mix(in oklch, #877f72 10%, white)"
         ]
       },
       "dark-syntax-keyword": {
         "role": "neutral",
         "displayName": "深色 · syntax-keyword",
-        "canonical": "#c7a6e8",
+        "canonical": "#d4a359",
         "tonalRamp": [
-          "color-mix(in oklch, #c7a6e8 30%, black)",
-          "color-mix(in oklch, #c7a6e8 52%, black)",
-          "color-mix(in oklch, #c7a6e8 74%, black)",
-          "color-mix(in oklch, #c7a6e8 98%, black)",
-          "color-mix(in oklch, #c7a6e8 78%, white)",
-          "color-mix(in oklch, #c7a6e8 54%, white)",
-          "color-mix(in oklch, #c7a6e8 30%, white)",
-          "color-mix(in oklch, #c7a6e8 10%, white)"
+          "color-mix(in oklch, #d4a359 30%, black)",
+          "color-mix(in oklch, #d4a359 52%, black)",
+          "color-mix(in oklch, #d4a359 74%, black)",
+          "color-mix(in oklch, #d4a359 98%, black)",
+          "color-mix(in oklch, #d4a359 78%, white)",
+          "color-mix(in oklch, #d4a359 54%, white)",
+          "color-mix(in oklch, #d4a359 30%, white)",
+          "color-mix(in oklch, #d4a359 10%, white)"
         ]
       },
       "dark-syntax-string": {
         "role": "neutral",
         "displayName": "深色 · syntax-string",
-        "canonical": "#c6ea81",
+        "canonical": "#9ab88a",
         "tonalRamp": [
-          "color-mix(in oklch, #c6ea81 30%, black)",
-          "color-mix(in oklch, #c6ea81 52%, black)",
-          "color-mix(in oklch, #c6ea81 74%, black)",
-          "color-mix(in oklch, #c6ea81 98%, black)",
-          "color-mix(in oklch, #c6ea81 78%, white)",
-          "color-mix(in oklch, #c6ea81 54%, white)",
-          "color-mix(in oklch, #c6ea81 30%, white)",
-          "color-mix(in oklch, #c6ea81 10%, white)"
+          "color-mix(in oklch, #9ab88a 30%, black)",
+          "color-mix(in oklch, #9ab88a 52%, black)",
+          "color-mix(in oklch, #9ab88a 74%, black)",
+          "color-mix(in oklch, #9ab88a 98%, black)",
+          "color-mix(in oklch, #9ab88a 78%, white)",
+          "color-mix(in oklch, #9ab88a 54%, white)",
+          "color-mix(in oklch, #9ab88a 30%, white)",
+          "color-mix(in oklch, #9ab88a 10%, white)"
         ]
       },
       "dark-syntax-function": {
         "role": "neutral",
         "displayName": "深色 · syntax-function",
-        "canonical": "#87cddd",
+        "canonical": "#8db9c9",
         "tonalRamp": [
-          "color-mix(in oklch, #87cddd 30%, black)",
-          "color-mix(in oklch, #87cddd 52%, black)",
-          "color-mix(in oklch, #87cddd 74%, black)",
-          "color-mix(in oklch, #87cddd 98%, black)",
-          "color-mix(in oklch, #87cddd 78%, white)",
-          "color-mix(in oklch, #87cddd 54%, white)",
-          "color-mix(in oklch, #87cddd 30%, white)",
-          "color-mix(in oklch, #87cddd 10%, white)"
+          "color-mix(in oklch, #8db9c9 30%, black)",
+          "color-mix(in oklch, #8db9c9 52%, black)",
+          "color-mix(in oklch, #8db9c9 74%, black)",
+          "color-mix(in oklch, #8db9c9 98%, black)",
+          "color-mix(in oklch, #8db9c9 78%, white)",
+          "color-mix(in oklch, #8db9c9 54%, white)",
+          "color-mix(in oklch, #8db9c9 30%, white)",
+          "color-mix(in oklch, #8db9c9 10%, white)"
         ]
       },
       "dark-syntax-number": {
         "role": "neutral",
         "displayName": "深色 · syntax-number",
-        "canonical": "#ecc488",
+        "canonical": "#d99270",
         "tonalRamp": [
-          "color-mix(in oklch, #ecc488 30%, black)",
-          "color-mix(in oklch, #ecc488 52%, black)",
-          "color-mix(in oklch, #ecc488 74%, black)",
-          "color-mix(in oklch, #ecc488 98%, black)",
-          "color-mix(in oklch, #ecc488 78%, white)",
-          "color-mix(in oklch, #ecc488 54%, white)",
-          "color-mix(in oklch, #ecc488 30%, white)",
-          "color-mix(in oklch, #ecc488 10%, white)"
+          "color-mix(in oklch, #d99270 30%, black)",
+          "color-mix(in oklch, #d99270 52%, black)",
+          "color-mix(in oklch, #d99270 74%, black)",
+          "color-mix(in oklch, #d99270 98%, black)",
+          "color-mix(in oklch, #d99270 78%, white)",
+          "color-mix(in oklch, #d99270 54%, white)",
+          "color-mix(in oklch, #d99270 30%, white)",
+          "color-mix(in oklch, #d99270 10%, white)"
         ]
       },
       "dark-syntax-property": {
         "role": "neutral",
         "displayName": "深色 · syntax-property",
-        "canonical": "#e3a1b0",
+        "canonical": "#cda0b3",
         "tonalRamp": [
-          "color-mix(in oklch, #e3a1b0 30%, black)",
-          "color-mix(in oklch, #e3a1b0 52%, black)",
-          "color-mix(in oklch, #e3a1b0 74%, black)",
-          "color-mix(in oklch, #e3a1b0 98%, black)",
-          "color-mix(in oklch, #e3a1b0 78%, white)",
-          "color-mix(in oklch, #e3a1b0 54%, white)",
-          "color-mix(in oklch, #e3a1b0 30%, white)",
-          "color-mix(in oklch, #e3a1b0 10%, white)"
+          "color-mix(in oklch, #cda0b3 30%, black)",
+          "color-mix(in oklch, #cda0b3 52%, black)",
+          "color-mix(in oklch, #cda0b3 74%, black)",
+          "color-mix(in oklch, #cda0b3 98%, black)",
+          "color-mix(in oklch, #cda0b3 78%, white)",
+          "color-mix(in oklch, #cda0b3 54%, white)",
+          "color-mix(in oklch, #cda0b3 30%, white)",
+          "color-mix(in oklch, #cda0b3 10%, white)"
         ]
       }
     },
@@ -489,24 +549,28 @@
     "motion": [
       {
         "name": "state",
-        "value": "180ms",
-        "purpose": "文字、边框、背景及箭头状态过渡。"
+        "value": "180ms ease",
+        "purpose": "文字、边框、背景与箭头状态过渡。"
       },
       {
-        "name": "press",
-        "value": "100ms",
-        "purpose": "按下时向下移动 1px。"
+        "name": "editorial-reveal",
+        "value": "720ms cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "首屏与杂志版块克制淡入上移。"
       },
       {
         "name": "page-enter",
-        "value": "300ms cubic-bezier(0.2, 0.7, 0.2, 1)",
-        "purpose": "页面淡入并复位 5px 位移。"
+        "value": "380ms cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "文章页与归档页淡入复位。"
       }
     ],
     "breakpoints": [
       {
-        "name": "compact-desktop",
-        "value": "1100px"
+        "name": "reading-toc",
+        "value": "1180px"
+      },
+      {
+        "name": "tablet-stack",
+        "value": "960px"
       },
       {
         "name": "mobile",
@@ -530,9 +594,9 @@
       "name": "Brand signature",
       "kind": "custom",
       "refersTo": "brand",
-      "description": "侧栏顶部的手写签名，纯路径 SVG，不加载字体，颜色跟随 currentColor。",
-      "html": "<a class=\"ds-brand\" href=\"#\"><svg viewBox=\"0 0 3751 1000\" aria-hidden=\"true\" fill=\"currentColor\"><path d=\"M130 713Q97 713 67 704Q38 694 19 675Q0 656 0 627Q0 597 26 573Q52 549 100 549Q151 549 196 572Q242 595 292 621Q335 580 368 526Q401 472 432 412Q463 352 496 292Q529 232 570 181Q577 172 584 163Q591 153 600 144Q556 119 506 105Q457 91 404 91Q338 91 282 108Q226 124 184 153Q143 181 120 217Q96 253 96 291Q96 324 110 346Q124 368 146 379Q168 389 189 389Q217 389 237 378Q257 368 270 352Q283 335 289 320Q295 305 296 295Q296 290 303 290Q315 290 312 303Q308 335 288 359Q268 383 240 396Q212 409 182 409Q147 409 118 396Q89 383 72 356Q55 329 55 290Q55 238 83 196Q111 155 160 126Q209 97 272 82Q335 67 406 67Q461 67 516 80Q571 93 621 120Q642 96 664 78Q686 60 709 51Q720 47 726 47Q731 47 731 49Q731 53 713 69Q702 79 688 98Q673 118 658 141Q706 173 744 217Q781 262 803 318Q824 375 824 444Q824 511 801 561Q778 612 738 644Q697 677 645 694Q593 710 535 710Q467 710 409 692Q351 673 301 650Q262 681 220 697Q177 713 130 713ZM604 227Q587 254 563 294Q539 335 509 382Q479 429 447 477Q415 524 382 565Q350 607 319 635Q362 656 413 671Q465 686 530 686Q604 686 658 655Q713 624 743 571Q774 518 774 450Q774 363 737 291Q700 219 638 171Q628 188 619 203Q610 217 604 227ZM130 689Q171 691 210 674Q249 657 274 636Q226 613 186 594Q145 575 111 575Q83 575 67 591Q52 608 52 628Q52 653 73 670Q93 687 130 689ZM885 679Q856 679 843 662Q831 644 831 622Q831 610 834 598Q837 585 841 575L895 437Q897 431 897 426Q897 418 893 412Q889 406 888 404L932 402Q944 401 949 405Q954 409 954 413Q954 418 949 431Q941 450 927 479Q913 508 900 539Q887 569 878 596Q868 622 868 636Q868 647 874 654Q879 661 892 661Q909 661 925 648Q941 635 956 614Q970 593 983 569Q995 545 1004 524Q1014 524 1014 531Q1006 551 993 577Q980 603 963 626Q947 648 927 664Q908 679 885 679ZM957 352Q946 352 939 344Q931 336 931 325Q931 311 942 301Q953 290 967 290Q978 290 986 297Q994 304 994 315Q994 330 983 341Q972 352 957 352ZM926 683Q956 626 982 569Q1009 511 1036 460Q1052 431 1063 419Q1074 408 1092 408Q1099 408 1106 410Q1113 412 1120 412Q1125 412 1128 411Q1116 417 1099 443Q1081 468 1063 501Q1044 534 1030 563Q1045 544 1061 526Q1078 507 1098 490Q1116 475 1135 457Q1155 439 1174 426Q1193 413 1208 413Q1213 413 1215 414Q1230 421 1230 435Q1230 440 1226 449Q1216 477 1199 505Q1183 534 1169 563Q1181 548 1199 527Q1217 506 1235 490Q1253 474 1280 457Q1307 439 1334 426Q1360 413 1376 413Q1382 413 1384 414Q1384 414 1376 430Q1367 445 1354 471Q1340 496 1327 524Q1313 553 1302 579Q1291 605 1288 623Q1286 633 1286 642Q1286 655 1291 659Q1295 663 1301 663Q1317 663 1333 649Q1348 636 1364 614Q1379 593 1391 569Q1404 545 1413 524Q1422 524 1422 531Q1413 553 1400 579Q1387 605 1370 628Q1353 652 1333 667Q1313 682 1290 682Q1273 682 1258 671Q1243 660 1243 629Q1243 596 1259 563Q1274 530 1291 503Q1299 490 1299 482Q1299 472 1290 472Q1282 472 1268 480Q1254 488 1233 508Q1220 520 1203 541Q1185 563 1168 587Q1150 612 1137 636Q1124 661 1120 679Q1108 679 1101 669Q1094 659 1094 645Q1094 643 1094 640Q1094 638 1095 635Q1099 610 1108 593Q1116 575 1128 552Q1133 542 1140 528Q1148 514 1153 500Q1159 487 1159 478Q1159 470 1152 470Q1145 470 1134 478Q1122 485 1112 494Q1101 503 1096 508Q1075 527 1047 563Q1018 600 985 666Q980 675 974 677Q967 679 953 679Q945 679 939 679Q933 680 926 683ZM1287 898Q1277 898 1267 895Q1257 892 1246 894Q1251 889 1265 866Q1278 843 1297 809Q1315 775 1335 736Q1355 696 1373 657Q1392 618 1405 585Q1418 551 1422 531Q1418 531 1415 530Q1412 528 1413 524Q1413 524 1417 510Q1422 495 1427 475Q1432 454 1432 437Q1432 426 1429 418Q1427 410 1421 409L1461 403Q1465 402 1470 402Q1474 401 1477 401Q1484 401 1487 407Q1490 412 1490 428Q1490 448 1483 479Q1476 510 1467 533Q1476 518 1490 496Q1504 474 1522 450Q1541 427 1561 411Q1581 396 1600 396Q1604 396 1611 397Q1633 403 1642 419Q1652 436 1652 458Q1652 482 1642 511Q1633 540 1618 568Q1603 596 1584 618Q1562 646 1530 663Q1499 680 1466 680Q1437 680 1411 665L1335 856Q1323 880 1313 889Q1303 898 1287 898ZM1441 663Q1463 663 1491 642Q1519 621 1545 589Q1571 556 1589 523Q1601 501 1607 482Q1612 463 1612 449Q1612 418 1590 418Q1579 418 1563 429Q1547 441 1525 470Q1502 502 1474 551Q1446 600 1417 653Q1427 663 1441 663ZM1720 681Q1690 681 1676 663Q1662 645 1662 620Q1662 595 1669 567Q1677 540 1682 522Q1695 477 1715 426Q1734 375 1758 325Q1782 276 1805 237Q1823 205 1845 190Q1866 174 1882 174Q1895 174 1902 183Q1910 193 1910 211Q1910 224 1906 242Q1901 259 1891 282Q1863 344 1824 407Q1785 470 1726 524Q1716 547 1709 572Q1703 598 1703 614Q1703 664 1737 664Q1762 664 1794 626Q1825 589 1853 524Q1856 524 1860 525Q1863 526 1863 531Q1854 553 1841 579Q1827 605 1810 628Q1793 652 1770 667Q1748 681 1720 681ZM1732 498Q1761 469 1788 430Q1815 391 1839 349Q1863 307 1879 269Q1884 257 1888 242Q1892 228 1892 218Q1892 207 1886 207Q1883 207 1876 213Q1870 219 1860 234Q1844 254 1826 288Q1808 323 1790 362Q1771 401 1756 438Q1741 474 1732 498ZM1911 682Q1881 682 1858 663Q1834 644 1834 604Q1834 571 1849 535Q1864 498 1888 465Q1913 433 1943 412Q1973 392 2003 392Q2018 392 2033 400Q2047 409 2047 431Q2047 451 2032 475Q2017 499 1989 520Q1977 529 1958 537Q1940 545 1921 550Q1903 555 1891 555Q1887 565 1883 581Q1880 597 1880 614Q1880 634 1888 650Q1896 666 1917 666Q1944 666 1967 651Q1990 636 2008 612Q2026 589 2039 565Q2051 541 2059 524Q2068 524 2068 531Q2058 554 2045 580Q2031 607 2013 630Q1995 652 1970 667Q1945 682 1911 682ZM1896 541Q1908 541 1934 533Q1961 524 1982 506Q2003 487 2014 465Q2026 443 2026 428Q2026 410 2013 410Q2003 410 1986 423Q1970 436 1945 466Q1929 486 1916 508Q1902 530 1896 541ZM2075 682Q2043 682 2022 662Q2002 641 2002 619Q2002 600 2011 585Q2020 569 2035 569L2036 567Q2054 535 2070 502Q2087 469 2107 431Q2124 400 2143 380Q2163 360 2189 360Q2196 360 2207 362Q2218 365 2218 374Q2218 380 2211 380Q2205 380 2199 377Q2192 374 2188 374Q2173 374 2162 392Q2152 409 2152 429Q2152 451 2159 468Q2166 486 2176 502Q2185 518 2193 534Q2200 551 2200 570Q2200 608 2185 632Q2170 656 2146 668H2147Q2189 668 2217 628Q2245 588 2272 524Q2282 524 2282 531Q2266 567 2248 602Q2230 636 2205 659Q2180 681 2144 681Q2128 681 2116 678Q2097 682 2075 682ZM2063 597Q2063 616 2072 634Q2081 652 2104 661Q2125 648 2137 623Q2148 598 2148 571Q2148 548 2144 525Q2139 502 2134 479Q2128 457 2128 439Q2128 433 2129 429Q2129 425 2130 421Q2116 442 2101 471Q2086 500 2072 526Q2059 553 2047 570Q2063 572 2063 597ZM2037 637Q2037 650 2046 660Q2055 669 2072 669Q2080 669 2087 668Q2071 657 2061 641Q2051 625 2051 604Q2043 612 2040 621Q2037 629 2037 637ZM2661 1000Q2605 1000 2570 979Q2535 958 2535 929Q2535 907 2558 881Q2581 856 2632 835Q2711 802 2799 793Q2888 783 2982 783Q3006 743 3026 691Q3046 639 3062 582Q3078 525 3091 471Q3076 504 3052 546Q3028 587 2997 626Q2965 665 2928 691Q2881 722 2831 722Q2795 722 2768 701Q2742 679 2742 632Q2742 628 2742 622Q2742 616 2743 611Q2750 571 2769 524Q2789 478 2814 432Q2839 387 2861 351Q2887 309 2906 266Q2925 222 2936 182Q2946 142 2946 112Q2946 88 2939 70Q2933 52 2917 43Q2882 20 2834 20Q2783 20 2726 43Q2669 67 2614 106Q2560 146 2518 197Q2475 247 2452 302Q2437 336 2431 366Q2424 396 2424 421Q2424 464 2441 492Q2457 521 2485 535Q2512 550 2543 550Q2569 550 2595 541Q2623 531 2647 509Q2672 486 2691 458Q2709 430 2720 401Q2730 372 2730 349Q2730 326 2719 311Q2707 296 2681 296Q2671 296 2660 299Q2657 299 2654 299Q2652 299 2650 299Q2643 299 2643 296Q2643 295 2648 291Q2652 287 2658 287Q2681 281 2697 281Q2730 281 2746 299Q2761 318 2761 347Q2761 380 2740 422Q2720 463 2682 500Q2644 538 2591 559Q2563 571 2532 571Q2492 571 2457 551Q2422 530 2400 493Q2379 455 2379 404Q2379 372 2387 342Q2395 312 2410 280Q2440 218 2489 167Q2538 116 2597 79Q2656 41 2717 20Q2778 0 2831 0Q2855 0 2876 4Q2896 7 2914 16Q2957 35 2974 68Q2992 101 2992 142Q2992 188 2974 240Q2955 291 2926 340Q2899 386 2873 436Q2847 486 2827 532Q2808 579 2800 616Q2799 624 2798 632Q2797 640 2797 646Q2797 674 2811 687Q2824 700 2845 700Q2879 700 2917 673Q2946 652 2974 618Q3002 583 3026 542Q3050 501 3069 459Q3088 417 3102 380Q3116 343 3123 318Q3124 311 3135 301Q3145 291 3155 291Q3161 291 3167 298Q3172 304 3172 320Q3172 336 3165 369Q3154 416 3138 471Q3123 526 3104 584Q3084 641 3063 693Q3042 744 3020 783Q3043 783 3073 782Q3104 781 3136 777Q3169 773 3196 764Q3223 755 3240 740Q3257 725 3257 701V697Q3257 689 3259 689Q3262 689 3266 702Q3267 705 3268 707Q3268 709 3268 713Q3268 730 3254 751Q3240 772 3207 786Q3177 798 3123 800Q3069 803 3007 803Q2967 864 2907 909Q2846 953 2784 976Q2750 989 2720 994Q2689 1000 2661 1000ZM2667 978Q2690 978 2717 973Q2745 968 2771 958Q2826 938 2880 900Q2934 862 2971 803Q2917 803 2860 809Q2804 814 2750 828Q2697 842 2648 870Q2612 890 2597 908Q2581 925 2581 939Q2581 957 2606 967Q2630 978 2667 978ZM3357 681Q3339 681 3325 671Q3311 661 3311 628Q3311 615 3313 603Q3315 591 3318 577Q3311 589 3298 607Q3285 624 3269 641Q3254 658 3237 669Q3221 681 3206 681Q3185 681 3173 662Q3160 643 3160 612Q3160 579 3175 542Q3190 504 3217 470Q3243 435 3278 413Q3312 392 3350 392Q3368 392 3385 398Q3402 404 3415 417Q3421 423 3421 430Q3421 435 3417 438Q3413 441 3406 440Q3397 412 3368 412Q3355 412 3337 421Q3315 432 3291 456Q3266 481 3245 512Q3224 543 3210 574Q3197 605 3197 631Q3197 657 3217 657Q3234 657 3253 640Q3272 624 3289 598Q3307 573 3321 548Q3335 523 3343 508Q3356 486 3366 472Q3376 457 3396 457Q3404 457 3413 460Q3422 462 3432 461Q3408 485 3390 518Q3372 551 3362 582Q3352 614 3352 636Q3352 660 3368 660Q3381 660 3396 645Q3411 631 3425 609Q3439 587 3451 564Q3463 541 3470 524Q3474 524 3477 525Q3480 526 3480 531Q3479 535 3477 538Q3475 542 3471 551Q3465 563 3453 585Q3442 607 3427 629Q3412 651 3394 666Q3376 681 3357 681ZM3393 685Q3422 627 3449 569Q3475 512 3503 460Q3519 431 3530 419Q3542 408 3560 408Q3567 408 3574 410Q3581 412 3588 412Q3593 412 3596 411Q3584 417 3566 443Q3548 468 3530 501Q3511 534 3497 563Q3512 544 3529 526Q3546 507 3566 490Q3585 474 3612 455Q3639 437 3665 425Q3690 413 3705 413Q3711 413 3713 414Q3713 414 3705 430Q3696 445 3683 471Q3669 496 3656 524Q3642 553 3631 579Q3620 605 3617 623Q3615 633 3615 642Q3615 655 3620 659Q3624 663 3630 663Q3645 663 3661 649Q3677 636 3692 614Q3707 593 3720 569Q3733 545 3742 524Q3751 524 3751 531Q3742 553 3729 579Q3716 605 3699 628Q3683 652 3663 667Q3643 682 3620 682Q3604 682 3586 671Q3569 660 3569 629Q3569 620 3571 610Q3572 600 3576 588Q3583 572 3591 554Q3600 535 3620 503Q3626 494 3627 490Q3628 485 3628 482Q3628 472 3620 472Q3612 472 3598 480Q3584 488 3563 508Q3543 527 3516 563Q3488 598 3452 667Q3446 677 3439 678Q3433 679 3421 680Q3413 681 3405 681Q3398 681 3393 685Z\"/></svg></a>",
-      "css": ".ds-brand{display:inline-flex;width:fit-content;text-decoration:none}.ds-brand svg{height:36px;width:auto;color:var(--foreground,#e6eee8);transition:color 180ms}.ds-brand:hover svg{color:var(--accent,#c6ea81)}@media(max-width:700px){.ds-brand svg{height:30px}}"
+      "description": "定制单线手写体「DimplesY」签名，致敬 antfu.me 钢笔笔触与逐笔绘制动效，颜色跟随 currentColor。",
+      "html": "<a class=\"ds-brand\" href=\"#\"><svg viewBox=\"0 0 310 98\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path stroke-width=\"4.4\" d=\"M 33 20 C 30 35, 25 53, 21 67\"/><path stroke-width=\"4.2\" d=\"M 15 26 C 34 14, 70 15, 70 39 C 70 61, 44 71, 17 67\"/><path stroke-width=\"3.8\" d=\"M 78 52 C 81 48, 84 44, 86 43 C 84 51, 81 59, 81 64 C 81 67, 85 67, 90 61 C 93 57, 97 48, 100 44 C 98 51, 96 59, 95 65 C 99 54, 106 44, 111 44 C 114 44, 111 56, 109 65 C 114 54, 121 44, 126 44 C 129 44, 126 57, 125 63 C 125 67, 130 67, 136 60 C 140 55, 144 48, 146 44 C 143 56, 139 73, 135 86 C 139 72, 143 56, 147 47 C 151 42, 162 42, 161 52 C 160 61, 150 66, 143 64 C 149 67, 158 65, 165 58 C 174 48, 187 28, 188 18 C 189 13, 183 14, 179 22 C 174 33, 168 52, 167 62 C 167 67, 172 67, 179 61 C 186 56, 195 49, 194 44 C 193 41, 186 43, 183 50 C 180 57, 182 65, 190 65 C 196 65, 202 60, 206 54 C 209 49, 213 44, 215 43 C 216 49, 222 54, 219 61 C 216 66, 208 67, 204 64 C 209 65, 215 63, 222 56\"/><path stroke-width=\"4.6\" d=\"M 88 32 C 89.5 30.5, 91.5 29.5, 92.5 29\"/><path stroke-width=\"4.3\" d=\"M 232 22 C 234 36, 240 49, 248 49 C 258 49, 267 34, 276 17 C 266 43, 255 68, 245 86 C 239 95, 230 92, 235 82 C 242 69, 266 64, 294 59\"/></svg></a>",
+      "css": ".ds-brand{display:inline-flex;width:fit-content;text-decoration:none}.ds-brand svg{height:36px;width:auto;color:var(--foreground,#f2ede4);transition:color 200ms}.ds-brand:hover svg{color:var(--accent,#d4a359)}@media(max-width:700px){.ds-brand svg{height:24px}}"
     },
     {
       "name": "Theme toggle",
@@ -591,6 +655,22 @@
       "css": ".ds-btt-wrap{display:flex;justify-content:flex-end;padding:24px}.ds-btt{width:38px;height:38px;border:1px solid var(--rule,#344546);border-radius:3px;background:var(--background,#132324);color:var(--muted,#a6b9b1);font:14px/1 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;cursor:pointer;transition:border-color 180ms,color 180ms,transform 100ms}.ds-btt:hover{border-color:var(--accent,#c6ea81);color:var(--accent,#c6ea81)}.ds-btt:active{transform:translateY(1px)}.ds-btt:focus-visible{outline:2px solid var(--accent,#c6ea81);outline-offset:5px}@media(max-width:700px){.ds-btt{width:36px;height:36px}}"
     },
     {
+      "name": "Reading TOC",
+      "kind": "custom",
+      "refersTo": "reading-toc",
+      "description": "阅读栏右侧的粘滞目录：当前章节转强调色并带一条滑动的竖条强调条，两端随滚动渐隐。",
+      "html": "<div class=\"ds-rail\"><nav class=\"ds-toc\" aria-label=\"目录\"><p class=\"ds-toc-title\">目录</p><ol><li><a href=\"#\">为什么需要目录</a></li><li data-depth=\"3\"><a href=\"#\">读者与作者</a></li><li data-active><a href=\"#\" aria-current=\"location\">结构从哪里来</a></li><li><a href=\"#\">移动端表现</a></li></ol><span class=\"ds-marker\" aria-hidden=\"true\"></span></nav></div>",
+      "css": ".ds-rail{display:flex;justify-content:flex-end;padding:24px}.ds-toc{position:relative;width:200px;padding-left:18px;border-left:1px solid var(--rule,#344546)}.ds-toc-title{margin:0 0 10px;font:12px/1.8 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;letter-spacing:.04em;color:var(--muted,#a6b9b1)}.ds-toc ol{margin:0;padding:0;list-style:none}.ds-toc li{padding:4px 0}.ds-toc li[data-depth=\"3\"]{padding-left:12px}.ds-toc a{display:block;font-size:13px;line-height:1.6;color:var(--muted,#a6b9b1);text-decoration:none;transition:color 180ms}.ds-toc a:hover{color:var(--foreground,#e6eee8)}.ds-toc li[data-depth=\"3\"] a{font-size:12px}.ds-toc li[data-active] a{color:var(--accent,#c6ea81)}.ds-marker{position:absolute;left:-1px;top:82px;width:2px;height:29px;border-radius:1px;background:var(--accent,#c6ea81)}"
+    },
+    {
+      "name": "Image zoom",
+      "kind": "custom",
+      "refersTo": "image-zoom",
+      "description": "点击正文图片就地在纸面色遮罩上放大，关闭按钮沿用 quiet 控件外观。",
+      "html": "<div class=\"ds-zoom\"><div class=\"ds-zoom-stage\"><div class=\"ds-zoom-img\">图片按视口等比放大</div><button class=\"ds-zoom-close\" aria-label=\"关闭放大图片\">✕</button></div></div>",
+      "css": ".ds-zoom{position:relative;padding:24px;background:color-mix(in srgb, var(--background,#132324) 96%, transparent)}.ds-zoom-stage{position:relative;min-height:180px;border:1px solid var(--rule,#344546);border-radius:3px;display:flex;align-items:center;justify-content:center;color:var(--muted,#a6b9b1);font-size:13px}.ds-zoom-close{position:absolute;inset:24px 24px auto auto;width:40px;height:40px;border:1px solid var(--rule,#344546);border-radius:3px;background:var(--background,#132324);color:var(--muted,#a6b9b1);font-size:16px;cursor:pointer;transition:border-color 180ms,color 180ms}.ds-zoom-close:hover{border-color:var(--accent,#c6ea81);color:var(--accent,#c6ea81)}"
+    },
+    {
       "name": "Mixed article body",
       "kind": "custom",
       "description": "中英混排正文：英文衬线、中文无衬线，标题无衬线，代码等宽。",
@@ -599,48 +679,39 @@
     }
   ],
   "narrative": {
-    "northStar": "开发者的编辑桌",
-    "overview": "一个安静、清晰、精确的个人写作空间。深青墨底色承托文字，浅草绿标记当前位置与可进入的内容；浅色主题则像雾白纸上的绿墨。路径式面包屑、等宽日期与手写签名共同传达开发者气质，中文排版保留温度。\n\n整体平面、细线分区，组件克制。文章索引依靠列对齐与横向分隔线组织信息，长文依靠有限行宽、宽松行距和清晰标题层级组织阅读。空白是布局的一部分，内容较少时无需填满屏幕。",
+    "northStar": "Editorial Atelier · 独立数字出版物",
+    "overview": "一座具有独立刊物质感的个人写作与产品构建空间。深色主题（默认）以深夜墨纸与古铜金呈现温润夜读画廊氛围；浅色主题以暖棉宣纸与松烟墨配印泥赭石还原独立纸本杂志的克制优雅。单列悬浮顶栏、非对称个人门面首屏与主打文章流让站点即便文章尚少依然完整饱满。",
     "keyCharacteristics": [
-      "深青墨与雾白纸双主题，绿色承担主要强调。",
-      "系统中文无衬线字体搭配等宽的路径、编号与日期。",
-      "桌面侧栏与平面文章索引；移动端横向导航与纵向条目。",
-      "细分隔线、微圆角、短促状态反馈，无悬浮卡片层级。"
+      "深夜墨纸 + 古铜金 / 暖棉宣纸 + 印泥赭石双主题。",
+      "Cormorant Garamond + Noto Serif SC 杂志展示衬线搭配 Lora 混排正文与 JetBrains Mono 元数据。",
+      "悬浮毛玻璃顶栏、非对称个人门面 Hero 与扉页档案板（Folio Plate）。",
+      "双线刊头、建筑角标、细腻纸面颗粒与克制微动效。"
     ],
     "rules": [
       {
         "name": "The Semantic Pair Rule",
-        "body": "使用前景、背景和交互状态的同主题配对；新增样式引用现有语义变量，不将深色主题的浅草绿直接用于浅色正文链接。",
+        "body": "使用同主题前景/背景语义变量，确保双主题均满足高对比度阅读标准。",
         "section": "Colors"
       },
       {
-        "name": "The Quiet Hierarchy Rule",
-        "body": "保持正文宽松、辅助文字收敛，延续现有的中等字重层级；不要把导航或日期提升为大号展示文字。",
+        "name": "The Editorial Hierarchy Rule",
+        "body": "大号衬线标题建立杂志张力，正文保持宽松混排，元数据使用等宽收敛。",
         "section": "Typography"
       },
       {
         "name": "The Reading Width Rule",
-        "body": "索引利用工作区宽度，文章正文保留最大阅读栏；长代码和表格在自身容器内横向滚动，不撑宽整个页面。",
+        "body": "长文正文限定 740px 阅读栏，宽屏右侧呈现粘滞目录；代码和表格容器内滚动不撑宽页面。",
         "section": "Layout"
-      },
-      {
-        "name": "The Flat Surface Rule",
-        "body": "延续平面关系，用细线与色调变化区分区域；不要为现有文章条目添加投影、玻璃模糊或浮起卡片。",
-        "section": "Elevation & Depth"
       }
     ],
     "dos": [
-      "**Do** 使用现有语义色变量，同时维护深色与浅色主题。",
-      "**Do** 保留列对齐、细线分区及正文最大阅读栏，让内容建立层级。",
-      "**Do** 将路径、编号、日期和代码交给等宽字体，中文阅读交给系统无衬线字体。",
-      "**Do** 同步维护悬停、键盘焦点、当前项和减少动态效果的状态。",
-      "**Do** 根据实际内容隐藏次要列、调整日期位置，延续现有移动端行为。"
+      "**Do** 使用现有语义变量同时维护深色墨纸与浅色宣纸双主题。",
+      "**Do** 保留双线刊头、手写签名与衬线展示层级的出版物气质。",
+      "**Do** 同步维护键盘焦点、悬停状态与 prefers-reduced-motion 降级。"
     ],
     "donts": [
-      "**Don't** 将文章索引改成带投影的大圆角卡片，或用装饰填满空白。",
-      "**Don't** 将代码语法色扩展为全站 UI 配色，或混用两个主题的前景背景。",
-      "**Don't** 隐藏键盘焦点，或让长代码、长链接与表格撑宽页面。",
-      "**Don't** 将本文未实现的表单、弹窗和按钮变体视为既有组件规范。"
+      "**Don't** 引入廉价高饱和霓虹光效或重投影悬浮卡片。",
+      "**Don't** 混用深浅两套主题的强调色，或让长代码撑破阅读栏。"
     ]
   }
 }

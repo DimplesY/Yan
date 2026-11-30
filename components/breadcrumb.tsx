@@ -9,7 +9,9 @@ export function Breadcrumb() {
 
   return (
     <nav className="breadcrumb" aria-label="面包屑">
-      <span aria-hidden="true">~/</span>
+      <span className="breadcrumb-prefix" aria-hidden="true">
+        ~/
+      </span>
       <Link href="/">dimplesy</Link>
       <span className="path-divider" aria-hidden="true">
         /

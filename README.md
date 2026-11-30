@@ -46,7 +46,7 @@ tags:
 - 正文中英混排自动分工：拉丁字母与半角标点用衬线字体，中文与全角标点用无衬线字体，无需在 frontmatter 标记语言。具体字体与规则见 [DESIGN.md](DESIGN.md) 的 Typography。
 - 文件名就是 URL：上面的文章地址为 `/articles/hello-world`。文件名建议使用英文小写和短横线。
 - 首页按日期倒序展示，支持按主题筛选。`/rss.xml` 输出最近文章的摘要，条数与站点信息由 [lib/rss-utils.ts](lib/rss-utils.ts) 中的默认配置控制。
-- 图片放进 `public/images/`，引用方式为 `![说明](/images/photo.jpg)`。
+- 图片放进 `public/images/`，引用方式为 `![说明](/images/photo.jpg)`；已发布的文章图片也可以直接用图床外链。读者点击图片可放大查看。
 - `pnpm dev` 下可直接预览修改。提交文件并按现有流程重新部署后，即公开发表。修改或删除同样需要重新部署。
 - `content/articles/` 是公开内容目录，不支持草稿；未准备发布的内容请放在目录外。保留文章文件名可避免旧链接失效。
 - Markdown 中的 HTML 不执行；代码块支持语法高亮，在开头的三个反引号后标注语言（如 `typescript`、`python`、`rust`），颜色跟随亮暗主题。未标注或不支持的语言按纯文本显示。
@@ -63,7 +63,7 @@ tags:
 ```sh
 pnpm exec tsc --noEmit
 pnpm lint
-pnpm exec tsx --test tests/articles.test.ts tests/markdown-code.test.tsx
+pnpm exec tsx --test tests/articles.test.ts tests/markdown-code.test.tsx tests/toc.test.ts
 ```
 
 涉及路由、元数据或 RSS 的改动，再运行 `pnpm build` 检查生产构建；可用脚本以 [package.json](package.json) 为准。

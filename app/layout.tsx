@@ -1,10 +1,11 @@
 import type { Metadata } from 'next'
-import { Lora } from 'next/font/google'
+import { Cormorant_Garamond, JetBrains_Mono, Lora, Noto_Serif_SC } from 'next/font/google'
 import { Rss } from 'lucide-react'
+import 'react-medium-image-zoom/dist/styles.css'
 import Link from 'next/link'
 import { BackToTop } from '@/components/back-to-top'
-import { Breadcrumb } from '@/components/breadcrumb'
 import { BrandSignature } from '@/components/brand-signature'
+import { MotionProvider } from '@/components/editorial-motion'
 import { ReadingProgress } from '@/components/reading-progress'
 import { SiteNav } from '@/components/site-nav'
 import { ThemeToggle } from '@/components/theme-toggle'
@@ -19,6 +20,24 @@ export const metadata: Metadata = {
   alternates: { types: { 'application/rss+xml': '/rss.xml' } },
 }
 
+const displaySerif = Cormorant_Garamond({
+  subsets: ['latin'],
+  weight: ['400', '500', '600'],
+  style: ['normal', 'italic'],
+  variable: '--font-display-serif',
+  display: 'swap',
+  adjustFontFallback: false,
+})
+
+const cjkSerif = Noto_Serif_SC({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700'],
+  variable: '--font-cjk-serif',
+  display: 'swap',
+  preload: false,
+  adjustFontFallback: false,
+})
+
 const readingSerif = Lora({
   subsets: ['latin'],
   style: ['normal', 'italic'],
@@ -26,50 +45,88 @@ const readingSerif = Lora({
   display: 'swap',
 })
 
+const monoFont = JetBrains_Mono({
+  subsets: ['latin'],
+  weight: ['400', '500'],
+  variable: '--font-mono',
+  display: 'swap',
+})
+
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="zh-CN" data-scroll-behavior="smooth" suppressHydrationWarning>
-      <body className={readingSerif.variable}>
+    <html
+      lang="zh-CN"
+      data-scroll-behavior="smooth"
+      className={`${displaySerif.variable} ${cjkSerif.variable} ${readingSerif.variable} ${monoFont.variable}`}
+      suppressHydrationWarning>
+      <body>
         <ThemeProvider attribute="class" defaultTheme="dark" enableSystem={false} disableTransitionOnChange>
-          <a href="#main-content" className="skip-link">
-            跳到正文
-          </a>
-          <div className="site-shell">
-            <aside className="sidebar">
-              <div className="sidebar-head">
-                <Link href="/" className="brand" aria-label="Dimples Yan 博客首页">
-                  <BrandSignature className="brand-signature" />
-                </Link>
-                <ThemeToggle className="sidebar-theme" />
-              </div>
-              <p className="sidebar-description">记录 · 构建</p>
-              <SiteNav />
-              <div className="sidebar-bottom">
-                <a className="text-link" href="/rss.xml">
-                  <Rss aria-hidden="true" strokeWidth={1.5} className="link-icon" />
-                  订阅 RSS ↗
-                </a>
-              </div>
-            </aside>
-            <div className="workspace">
+          <MotionProvider>
+            <a href="#main-content" className="skip-link">
+              跳到正文
+            </a>
+            <div className="ambient-backdrop" aria-hidden="true" />
+            <div className="paper-grain" aria-hidden="true" />
+            <div className="editorial-shell">
               <ReadingProgress />
-              <header className="workspace-bar">
-                <Breadcrumb />
-                <ThemeToggle className="bar-theme" />
-              </header>
-              {children}
-              <BackToTop />
-              <footer className="site-footer">
-                <div>
-                  <h2>DimplesY</h2>
-                  <p>记录 · 构建</p>
+              <header className="site-header">
+                <div className="site-header-inner">
+                  <Link href="/" className="brand" aria-label="Dimples Yan 博客首页">
+                    <BrandSignature className="brand-signature" />
+                  </Link>
+                  <SiteNav />
+                  <div className="header-actions">
+                    <a href="/rss.xml" className="header-icon-link" aria-label="订阅 RSS" title="订阅 RSS">
+                      <Rss aria-hidden="true" strokeWidth={1.5} className="size-[15px]" />
+                    </a>
+                    <ThemeToggle />
+                  </div>
                 </div>
-                <a href="https://github.com/DimplesY" className="text-link" target="_blank" rel="noopener noreferrer">
-                  GitHub ↗
-                </a>
+              </header>
+
+              <div className="site-body">{children}</div>
+
+              <BackToTop />
+
+              <footer className="site-footer">
+                <div className="site-footer-inner">
+                  <div className="footer-brand-col">
+                    <Link href="/" className="footer-brand" aria-label="回到 Dimples Yan 首页">
+                      <BrandSignature className="footer-signature" animated={false} />
+                    </Link>
+                    <p className="footer-manifesto">
+                      记录思考，构建产品，探索 AI 与商业的真实交点。
+                    </p>
+                  </div>
+                  <div className="footer-meta-col">
+                    <nav className="footer-links" aria-label="页脚导航">
+                      <Link href="/" className="text-link">
+                        文章索引
+                      </Link>
+                      <Link href="/articles/about" className="text-link">
+                        关于我
+                      </Link>
+                      <a href="/rss.xml" className="text-link">
+                        RSS 订阅 ↗
+                      </a>
+                      <a
+                        href="https://github.com/DimplesY"
+                        className="text-link"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        GitHub ↗
+                      </a>
+                    </nav>
+                    <p className="footer-colophon">
+                      <span>DIMPLESY ATELIER</span>
+                      <span aria-hidden="true">·</span>
+                      <span>ED. 2026</span>
+                    </p>
+                  </div>
+                </div>
               </footer>
             </div>
-          </div>
+          </MotionProvider>
         </ThemeProvider>
       </body>
     </html>
