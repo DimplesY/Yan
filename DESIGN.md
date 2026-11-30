@@ -40,40 +40,40 @@ colors:
   'dark-syntax-property': '#cda0b3'
 typography:
   hero-headline:
-    fontFamily: "Cormorant Garamond, Noto Serif SC, 'Songti SC', 'STSong', Georgia, serif"
-    fontSize: 'clamp(40px, 5.4vw, 66px)'
+    fontFamily: "Newsreader, Noto Serif SC, 'Songti SC', 'STSong', Georgia, serif"
+    fontSize: 'clamp(40px, 5.4vw, 64px)'
     fontWeight: 500
-    lineHeight: 1.22
-    letterSpacing: '-0.02em'
+    lineHeight: 1.24
+    letterSpacing: '-0.015em'
   reading-headline:
-    fontFamily: "Cormorant Garamond, Noto Serif SC, 'Songti SC', 'STSong', Georgia, serif"
-    fontSize: 'clamp(30px, 4.2vw, 48px)'
+    fontFamily: "Newsreader, Noto Serif SC, 'Songti SC', 'STSong', Georgia, serif"
+    fontSize: 'clamp(30px, 4vw, 46px)'
     fontWeight: 500
-    lineHeight: 1.28
-    letterSpacing: '-0.02em'
+    lineHeight: 1.3
+    letterSpacing: '-0.015em'
   featured-title:
-    fontFamily: "Cormorant Garamond, Noto Serif SC, 'Songti SC', 'STSong', Georgia, serif"
+    fontFamily: "Newsreader, Noto Serif SC, 'Songti SC', 'STSong', Georgia, serif"
     fontSize: 'clamp(26px, 3vw, 36px)'
     fontWeight: 500
     lineHeight: 1.32
     letterSpacing: '-0.015em'
   title:
-    fontFamily: "Cormorant Garamond, Noto Serif SC, 'Songti SC', 'STSong', Georgia, serif"
+    fontFamily: "Newsreader, Noto Serif SC, 'Songti SC', 'STSong', Georgia, serif"
     fontSize: 'clamp(21px, 2.2vw, 25px)'
     fontWeight: 500
     lineHeight: 1.4
   body:
-    fontFamily: "Lora, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif"
+    fontFamily: "Newsreader, Noto Sans SC, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif"
     fontSize: '17px'
     fontWeight: 400
     lineHeight: 1.95
   lead:
-    fontFamily: "Lora, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif"
+    fontFamily: "Inter, Noto Sans SC, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif"
     fontSize: '16px'
     fontWeight: 400
     lineHeight: 1.9
   summary:
-    fontFamily: "-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif"
+    fontFamily: "Inter, Noto Sans SC, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif"
     fontSize: '14.5px'
     fontWeight: 400
     lineHeight: 1.8
@@ -83,22 +83,22 @@ typography:
     fontWeight: 400
     lineHeight: 1.6
   section-heading:
-    fontFamily: "Cormorant Garamond, Noto Serif SC, 'Songti SC', 'STSong', Georgia, serif"
+    fontFamily: "Newsreader, Noto Serif SC, 'Songti SC', 'STSong', Georgia, serif"
     fontSize: '28px'
     fontWeight: 500
     lineHeight: 1.4
   subheading:
-    fontFamily: "Cormorant Garamond, Noto Serif SC, 'Songti SC', 'STSong', Georgia, serif"
+    fontFamily: "Newsreader, Noto Serif SC, 'Songti SC', 'STSong', Georgia, serif"
     fontSize: '23px'
     fontWeight: 500
     lineHeight: 1.4
   minor-heading:
-    fontFamily: "Cormorant Garamond, Noto Serif SC, 'Songti SC', 'STSong', Georgia, serif"
+    fontFamily: "Newsreader, Noto Serif SC, 'Songti SC', 'STSong', Georgia, serif"
     fontSize: '19px'
     fontWeight: 500
     lineHeight: 1.4
   table:
-    fontFamily: "-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif"
+    fontFamily: "Inter, Noto Sans SC, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif"
     fontSize: '15px'
     fontWeight: 400
     lineHeight: 1.75
@@ -164,16 +164,16 @@ components:
 
 一座具有独立刊物质感的个人写作与产品构建空间。深色主题（默认）以「深夜墨纸与古铜金」呈现沉静、温润的夜读画廊氛围；浅色主题以「宣纸与松烟墨」配赭石印泥红，还原独立纸本杂志的克制优雅。
 
-全站采用单列居中的杂志架构，去除工具感侧栏，改用极简悬浮顶栏与极具辨识度的个人门面首屏（Hero Spread + 扉页档案板 Folio Plate），下方衔接「主打刊载 + 编排索引」文章流。双线刊头、手写签名、衬线大标题、细腻纸面噪点与克制的微动效共同构成作者性，即便收录文章尚少，首屏与整体仍保持完整饱满的独立出版物气场。
+全站采用单列居中的杂志架构，去除工具感侧栏，改用极简悬浮顶栏。**首页（`/`）定位为纯粹的个人主页**（非对称个人封面 Hero + 扉页名片板 + 核心关注方向三列编排 + 技术边界图谱 + 漫游入口），**文章归档与主题筛选独立承载于 `/writing`**（主打最新刊载 + 编排索引行），保持访问者第一眼聚焦于「人」而非堆砌文章列表。极细单线分隔、手写签名、衬线大标题、细腻纸面噪点与克制的微动效共同构成作者性。
 
-依据为 `app/globals.css`、`app/layout.tsx`、`app/page.tsx`、`app/articles/[slug]/page.tsx`、`app/not-found.tsx` 与 `components/` 下的组件。上方 token 与源代码保持同步，运行时通过 `:root` / `.dark` CSS 变量整组切换。
+依据为 `app/globals.css`、`app/layout.tsx`、`app/page.tsx`、`app/writing/page.tsx`、`app/articles/[slug]/page.tsx`、`app/not-found.tsx` 与 `components/` 下的组件。上方 token 与源代码保持同步，运行时通过 `:root` / `.dark` CSS 变量整组切换。
 
 **Key Characteristics:**
 
 - **双主题温润纸墨**：深色黑曜墨纸配古铜金（`#d4a359`），浅色暖棉宣纸配松烟墨与印泥赭石（`#9e532b`）。
-- **杂志级多字体编排**：`Cormorant Garamond` + `Noto Serif SC` 负责大号展示与文章标题；`Lora` + 系统中文无衬线负责中英混排长文阅读；`JetBrains Mono` 负责期号、路径、日期、阅读时长与代码。
-- **独立门面首屏 + 精选文章流**：顶部悬浮毛玻璃刊头、非对称封面首屏（个人宣言 + 扉页档案板）、最新文章主打版块与精致索引行。
-- **双线分隔与细腻纸感**：以 `3px double` 杂志刊头线、建筑角标、微弱纸面纹理与柔和画廊聚光建立层次，杜绝廉价霓虹与浮夸阴影。
+- **杂志级多字体编排**：`Newsreader`（光学字号可变衬线）+ `Noto Serif SC` 负责大号展示与文章标题，中英光学字重协调且避免对中文宋体施加伪斜体；`Inter` + `Noto Sans SC` 负责清晰统一的界面与导语；`Newsreader` + `Noto Sans SC` 负责中英混排长文正文；`JetBrains Mono` 负责期号、路径、日期、阅读时长与代码。
+- **个人主页与写作空间分离**：`/` 为个人门面主页（封面宣言、扉页名片板、关注领域、技术栈与探索入口），`/writing` 为独立文章归档页，`/articles/[slug]` 为长文阅读页。
+- **单细线分隔与细腻纸感**：以克制的 `1px` 单细线、建筑角标、微弱纸面纹理与柔和画廊聚光建立层次，不使用粗重双线、廉价霓虹或浮夸阴影。
 
 ## Colors
 
@@ -193,7 +193,7 @@ components:
 | foreground  | 骨白暖墨 `#f2ede4` / 松烟深墨 `#1c1915`：主要内容    |
 | muted       | 暖灰石 `#9d9588` / 褐灰墨 `#635b50`：摘要、日期、元信息 |
 | rule        | 浅纸折线 `#2a2722` / `#ddd4c5`：常规分隔线           |
-| rule-strong | 刊头重线 `#413c34` / `#c5b8a4`：双线刊头与描边按钮   |
+| rule-strong | 强调细线 `#413c34` / `#c5b8a4`：描边按钮与卡片悬停边框 |
 | code        | 墨底 `#161512` / 羊皮纸 `#ede5d7`：代码块背景        |
 | hover       | 轻暖提亮 `#1e1c18` / `#eae1d1`：列表行与图标悬停     |
 
@@ -201,17 +201,18 @@ components:
 
 ## Typography
 
-- **Display Serif (`--serif-display`)**：`Cormorant Garamond`（含斜体）+ `Noto Serif SC` + 系统宋体回退，用于首屏大标题、期号斜体数字、文章主标题及正文各级标题。
-- **Mixed Body Font (`--serif-body`)**：`Lora`（含斜体）+ 系统中文无衬线，浏览器逐字匹配拉丁衬线与中文无衬线，兼顾长文阅读舒适度与文学温度。
-- **Mono (`--mono`)**：`JetBrains Mono` + 系统等宽字体，用于刊头期号、面包屑路径、日期、阅读时长与代码块。
+- **Display Serif (`--serif-display`)**：`Newsreader`（含真斜体与 `opsz` 光学字号）+ `Noto Serif SC` + 系统宋体回退，用于首屏大标题、期号斜体数字、文章主标题及正文各级标题。中文强调词保持正体（不施加浏览器伪斜体），通过强调色与字重区分。
+- **UI Sans (`--sans`)**：`Inter`（开启 `cv02`/`cv03`/`cv04`/`cv11` 字形特性与 `font-optical-sizing: auto`）+ `Noto Sans SC` + 系统中文无衬线，用于导航、导语、摘要、按钮及卡片正文，跨 macOS / Windows 保持统一质感。
+- **Mixed Reading Body (`--serif-body`)**：`Newsreader` + `Noto Sans SC` + 系统中文无衬线，用于文章长文正文：拉丁字母与数字走 `Newsreader` 衬线，中文走清晰无衬线，兼顾技术文章的易读性与出版物温度。
+- **Mono (`--mono`)**：`JetBrains Mono` + 系统等宽字体，用于刊头期号、面包屑路径、日期（`tabular-nums`）、阅读时长与代码块。
 
 ## Layout
 
-- **整体容器**：最大宽度 `1120px`，左右内边距 `clamp(20px, 4vw, 48px)`，单列居中流式布局。
-- **悬浮顶栏 (`.site-header`)**：高度 `74px`（移动端 `62px`），三栏网格（左签名、中导航、右 RSS + 主题切换），半透明纸面毛玻璃叠加细底线。
-- **首屏封面 (`.hero-spread`)**：顶部双线日期行（`hero-dateline`），主体采用非对称两列（`1.28fr / 0.88fr`），左列展示斜体导语、大号衬线主标题、宣言与行动按钮，右列展示带四角定位线与鼠标柔光的扉页档案板（`FolioPlate`）。
-- **文章流 (`.writing-section`)**：双线刊头（标题 + 主题筛选标签）下方，默认首页视图将最新一篇呈现为两列主打版块（`.featured-essay`），其余文章以三列细线索引行（斜体序号 + 标题摘要元信息 + 右侧日期与阅读时长）排列。
-- **阅读页 (`.reading-page`)**：正文阅读栏宽 `740px`（`<= 1179px` 居中最大 `780px`），视口 `>= 1180px` 时右侧呈现 `220px` 粘滞目录栏（间隔 `56px`）。
+- **整体容器**：全站统一使用 `--container-max: 1120px` 与左右内边距 `--container-pad: clamp(20px, 4vw, 48px)`，确保顶栏、个人主页、写作归档页、文章阅读页、404 页与页脚严格对齐同一左右视觉基准线。
+- **悬浮顶栏 (`.site-header`)**：高度 `74px`（移动端 `62px`），三栏网格（左签名、中导航、右 RSS + 主题切换），97% 不透明纸面毛玻璃叠加细底线。
+- **个人主页（`/`）**：顶部单底线日期行（`hero-dateline`）+ 非对称封面（`1.28fr / 0.88fr`，左宣言与行动入口、右扉页名片板 `FolioPlate`）；下方依次衔接三列核心关注方向（`.pillars-grid`）、技术与探索边界清单（`.stack-table`）及两列探索入口卡片（`.portals-grid` + `.connect-strip`）。访问旧的 `/?tag=...` 链接时自动重定向至 `/writing?tag=...`。
+- **文章归档页（`/writing`）**：独立写作页头 + 主题筛选标签，默认视图将最新一篇呈现为两列主打版块（`.featured-essay`），其余文章以三列细线索引行（斜体序号 + 标题摘要元信息 + 右侧日期与阅读时长）排列。
+- **阅读页 (`.reading-page`)**：与全站共享 `1120px` 统一容器宽度；文章不含目录（标题少于 3 个）时正文与代码块直接对齐全站左右基准线；标题达到 3 个以上且视口 `>= 1180px` 时（`data-has-toc="true"`）在同宽容器内分为 `minmax(0, 1fr)` 正文 + `56px` 间隔 + `220px` 右侧粘滞目录栏。
 
 ### Responsive behavior
 
@@ -223,7 +224,7 @@ components:
 
 ## Elevation & Depth
 
-延续编辑出版物的平面克制，不使用高饱和投影或 3D 卡片翻转。层次由 `background`、`surface`、`code` 三档温润色面、`1px` 与 `3px double` 细线、超低透明度纸面颗粒（`.paper-grain`）、柔和环境光晕（`.ambient-backdrop`）及扉页板的鼠标跟随微光共同建立。
+延续编辑出版物的平面克制，不使用高饱和投影、粗重双线或 3D 卡片翻转。层次由 `background`、`surface`、`code` 三档温润色面、`1px` 单细线、超低透明度纸面颗粒（`.paper-grain`）、柔和环境光晕（`.ambient-backdrop`）及扉页板的鼠标跟随微光共同建立。
 
 ## Components
 

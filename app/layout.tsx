@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { Cormorant_Garamond, JetBrains_Mono, Lora, Noto_Serif_SC } from 'next/font/google'
+import { Inter, JetBrains_Mono, Newsreader, Noto_Sans_SC, Noto_Serif_SC } from 'next/font/google'
 import { Rss } from 'lucide-react'
 import 'react-medium-image-zoom/dist/styles.css'
 import Link from 'next/link'
@@ -20,11 +20,11 @@ export const metadata: Metadata = {
   alternates: { types: { 'application/rss+xml': '/rss.xml' } },
 }
 
-const displaySerif = Cormorant_Garamond({
+const editorialSerif = Newsreader({
   subsets: ['latin'],
   weight: ['400', '500', '600'],
   style: ['normal', 'italic'],
-  variable: '--font-display-serif',
+  variable: '--font-editorial-serif',
   display: 'swap',
   adjustFontFallback: false,
 })
@@ -38,11 +38,21 @@ const cjkSerif = Noto_Serif_SC({
   adjustFontFallback: false,
 })
 
-const readingSerif = Lora({
+const uiSans = Inter({
   subsets: ['latin'],
-  style: ['normal', 'italic'],
-  variable: '--font-reading-serif',
+  weight: ['400', '500', '600'],
+  variable: '--font-ui-sans',
   display: 'swap',
+  adjustFontFallback: false,
+})
+
+const cjkSans = Noto_Sans_SC({
+  subsets: ['latin'],
+  weight: ['400', '500', '600'],
+  variable: '--font-cjk-sans',
+  display: 'swap',
+  preload: false,
+  adjustFontFallback: false,
 })
 
 const monoFont = JetBrains_Mono({
@@ -50,6 +60,7 @@ const monoFont = JetBrains_Mono({
   weight: ['400', '500'],
   variable: '--font-mono',
   display: 'swap',
+  adjustFontFallback: false,
 })
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
@@ -57,7 +68,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <html
       lang="zh-CN"
       data-scroll-behavior="smooth"
-      className={`${displaySerif.variable} ${cjkSerif.variable} ${readingSerif.variable} ${monoFont.variable}`}
+      className={`${editorialSerif.variable} ${cjkSerif.variable} ${uiSans.variable} ${cjkSans.variable} ${monoFont.variable}`}
       suppressHydrationWarning>
       <body>
         <ThemeProvider attribute="class" defaultTheme="dark" enableSystem={false} disableTransitionOnChange>
@@ -101,6 +112,9 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
                   <div className="footer-meta-col">
                     <nav className="footer-links" aria-label="页脚导航">
                       <Link href="/" className="text-link">
+                        主页
+                      </Link>
+                      <Link href="/writing" className="text-link">
                         文章索引
                       </Link>
                       <Link href="/articles/about" className="text-link">

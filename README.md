@@ -42,10 +42,10 @@ tags:
 ```
 
 - `title`、`date` 必填；日期为 `YYYY-MM-DD`，建议加引号。`description`、`tags` 可省略。
-- 添加 `unlisted: true` 的页面不进入首页索引、主题筛选和 RSS，但仍生成 `/articles/<文件名>` 并可直接访问；「关于我」即用此方式只保留在导航里。
+- 添加 `unlisted: true` 的页面不进入 `/writing` 文章索引、主题筛选和 RSS，但仍生成 `/articles/<文件名>` 并可直接访问；「关于我」即用此方式只保留在导航里。
 - 正文中英混排自动分工：拉丁字母与半角标点用衬线字体，中文与全角标点用无衬线字体，无需在 frontmatter 标记语言。具体字体与规则见 [DESIGN.md](DESIGN.md) 的 Typography。
 - 文件名就是 URL：上面的文章地址为 `/articles/hello-world`。文件名建议使用英文小写和短横线。
-- 首页按日期倒序展示，支持按主题筛选。`/rss.xml` 输出最近文章的摘要，条数与站点信息由 [lib/rss-utils.ts](lib/rss-utils.ts) 中的默认配置控制。
+- `/` 为个人主页，文章归档位于 `/writing`（按日期倒序展示，支持按主题筛选；旧链接 `/?tag=...` 会自动跳转至 `/writing?tag=...`）。`/rss.xml` 输出最近文章的摘要，条数与站点信息由 [lib/rss-utils.ts](lib/rss-utils.ts) 中的默认配置控制。
 - 图片放进 `public/images/`，引用方式为 `![说明](/images/photo.jpg)`；已发布的文章图片也可以直接用图床外链。读者点击图片可放大查看。
 - `pnpm dev` 下可直接预览修改。提交文件并按现有流程重新部署后，即公开发表。修改或删除同样需要重新部署。
 - `content/articles/` 是公开内容目录，不支持草稿；未准备发布的内容请放在目录外。保留文章文件名可避免旧链接失效。

@@ -41,7 +41,7 @@ export function BackToTop() {
       aria-hidden={!visible}
       aria-label="回到顶部"
       onClick={() => window.scrollTo(0, 0)}>
-      <ArrowUp aria-hidden="true" strokeWidth={1.5} className="size-[16px]" />
+      <ArrowUp aria-hidden="true" strokeWidth={1.5} className="size-4" />
     </Button>
   )
 }

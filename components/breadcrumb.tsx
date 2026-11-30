@@ -6,6 +6,7 @@ import { usePathname } from 'next/navigation'
 export function Breadcrumb() {
   const pathname = usePathname() ?? '/'
   const slug = pathname.startsWith('/articles/') ? decodeURIComponent(pathname.slice('/articles/'.length)) : ''
+  const isAbout = slug === 'about'
 
   return (
     <nav className="breadcrumb" aria-label="面包屑">
@@ -13,10 +14,14 @@ export function Breadcrumb() {
         ~/
       </span>
       <Link href="/">dimplesy</Link>
-      <span className="path-divider" aria-hidden="true">
-        /
-      </span>
-      <Link href="/">writing</Link>
+      {!isAbout && (
+        <>
+          <span className="path-divider" aria-hidden="true">
+            /
+          </span>
+          <Link href="/writing">writing</Link>
+        </>
+      )}
       {slug && (
         <>
           <span className="path-divider" aria-hidden="true">

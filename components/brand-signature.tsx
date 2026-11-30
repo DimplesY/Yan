@@ -1,5 +1,3 @@
-// 「DimplesY」定制单线手写体签名：致敬 antfu.me 的流畅钢笔/秀丽笔笔触与逐笔绘制动效。
-// 使用 pathLength="1" 配合 CSS stroke-dashoffset 实现自然书写顺序，颜色跟随 currentColor。
 export function BrandSignature({
   className,
   animated = true,

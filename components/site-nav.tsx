@@ -5,12 +5,19 @@ import { usePathname } from 'next/navigation'
 
 export function SiteNav() {
   const pathname = usePathname()
+  const isHome = pathname === '/'
   const isAbout = pathname === '/articles/about'
-  const isWriting = pathname === '/' || (pathname.startsWith('/articles/') && !isAbout)
+  const isWriting = pathname === '/writing' || (pathname.startsWith('/articles/') && !isAbout)
 
   return (
     <nav className="site-nav" aria-label="主导航">
-      <Link href="/" className={isWriting ? 'active' : undefined} aria-current={isWriting ? 'page' : undefined}>
+      <Link href="/" className={isHome ? 'active' : undefined} aria-current={isHome ? 'page' : undefined}>
+        主页
+      </Link>
+      <Link
+        href="/writing"
+        className={isWriting ? 'active' : undefined}
+        aria-current={isWriting ? 'page' : undefined}>
         文章
       </Link>
       <Link

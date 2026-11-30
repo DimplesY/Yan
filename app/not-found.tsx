@@ -7,10 +7,15 @@ export default function NotFound() {
       <h1>
         这一页，还没有写下<span>.</span>
       </h1>
-      <p className="not-found-copy">文章可能已移动，或这个地址有一点偏差。</p>
-      <Link href="/" className="editorial-cta">
-        回到文章索引 →
-      </Link>
+      <p className="not-found-copy">页面可能已移动，或这个地址有一点偏差。</p>
+      <div className="hero-actions">
+        <Link href="/" className="editorial-cta">
+          回到主页 →
+        </Link>
+        <Link href="/writing" className="outline-link">
+          浏览文章
+        </Link>
+      </div>
     </main>
   )
 }

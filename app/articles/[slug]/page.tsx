@@ -37,6 +37,7 @@ export default async function ArticlePage({ params }: Props) {
   if (!article) notFound()
 
   const headings = extractHeadings(article.content)
+  const hasToc = headings.length >= 3
   const readingMinutes = estimateReadingMinutes(article.content)
   // 与 extractHeadings 同源的去重规则：同名标题按出现顺序追加序号，保证锚点与目录一致
   const seenAnchors = new Map<string, number>()
@@ -48,10 +49,10 @@ export default async function ArticlePage({ params }: Props) {
   }
 
   return (
-    <main id="main-content" className="reading-page page-enter">
+    <main id="main-content" className="reading-page page-enter" data-has-toc={hasToc ? 'true' : undefined}>
       <div className="reading-topbar">
-        <Link href="/" className="text-link back-link">
-          ← 文章索引
+        <Link href={article.unlisted ? '/' : '/writing'} className="text-link back-link">
+          {article.unlisted ? '← 返回主页' : '← 文章索引'}
         </Link>
         <Breadcrumb />
       </div>
@@ -62,21 +63,25 @@ export default async function ArticlePage({ params }: Props) {
         <header className="reading-header">
           <div className="article-meta">
             {article.tags.length > 0 && (
-              <span className="article-meta-tags">
-                {article.tags.map((item, idx) => (
-                  <span key={item}>
-                    {idx > 0 && <span className="meta-sep"> · </span>}
-                    {article.unlisted ? (
-                      <span>{item}</span>
-                    ) : (
-                      <Link href={`/?tag=${encodeURIComponent(item)}`}>{item}</Link>
-                    )}
-                  </span>
-                ))}
-              </span>
+              <div className="article-meta-tags">
+                {article.tags.map((item) =>
+                  article.unlisted ? (
+                    <span key={item} className="meta-tag-chip">
+                      {item}
+                    </span>
+                  ) : (
+                    <Link key={item} href={`/writing?tag=${encodeURIComponent(item)}`} className="meta-tag-chip">
+                      {item}
+                    </Link>
+                  ),
+                )}
+              </div>
             )}
-            <time dateTime={article.date}>{article.date.replaceAll('-', '.')}</time>
-            <span className="article-meta-time">约 {readingMinutes} 分钟阅读</span>
+            <div className="article-meta-info">
+              <time dateTime={article.date}>{article.date.replaceAll('-', '.')}</time>
+              <span aria-hidden="true">·</span>
+              <span className="article-meta-time">约 {readingMinutes} 分钟阅读</span>
+            </div>
           </div>
 
           <h1>{article.title}</h1>
@@ -127,13 +132,27 @@ export default async function ArticlePage({ params }: Props) {
           <span className="ornament-line" />
         </div>
         <div className="reading-end-bar">
-          <Link className="text-link" href="/">
-            ← 返回文章索引
-          </Link>
-          <BrandSignature className="reading-end-signature" animated={false} />
-          <Link className="text-link" href="/articles/about">
-            关于作者 →
-          </Link>
+          {article.unlisted ? (
+            <>
+              <Link className="text-link" href="/">
+                ← 返回主页
+              </Link>
+              <BrandSignature className="reading-end-signature" animated={false} />
+              <Link className="text-link" href="/writing">
+                进入写作空间 →
+              </Link>
+            </>
+          ) : (
+            <>
+              <Link className="text-link" href="/writing">
+                ← 返回文章索引
+              </Link>
+              <BrandSignature className="reading-end-signature" animated={false} />
+              <Link className="text-link" href="/">
+                回到主页 →
+              </Link>
+            </>
+          )}
         </div>
       </footer>
     </main>

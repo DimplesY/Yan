@@ -27,7 +27,7 @@ export function ThemeToggle({ className }: { className?: string }) {
       disabled={!mounted}
       aria-label={mounted ? `切换到${fullLabel}` : '切换主题'}
       onClick={() => setTheme(nextTheme)}>
-      <Icon aria-hidden="true" strokeWidth={1.5} className="size-[14px]" />
+      <Icon aria-hidden="true" strokeWidth={1.5} className="size-3.5" />
       <span className="theme-toggle-label">{mounted ? label : '主题'}</span>
     </Button>
   )
