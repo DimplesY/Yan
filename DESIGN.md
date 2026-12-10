@@ -20,6 +20,11 @@ colors:
   'light-syntax-function': '#235a78'
   'light-syntax-number': '#9f4722'
   'light-syntax-property': '#7d3e57'
+  'light-heat-0': '#e7dfd1'
+  'light-heat-1': '#dec4b1'
+  'light-heat-2': '#cb9879'
+  'light-heat-3': '#b56e49'
+  'light-heat-4': '#9e532b'
   'dark-background': '#10100e'
   'dark-surface': '#171613'
   'dark-foreground': '#f2ede4'
@@ -38,6 +43,11 @@ colors:
   'dark-syntax-function': '#8db9c9'
   'dark-syntax-number': '#d99270'
   'dark-syntax-property': '#cda0b3'
+  'dark-heat-0': '#1c1a16'
+  'dark-heat-1': '#3e3322'
+  'dark-heat-2': '#6d5631'
+  'dark-heat-3': '#a27d42'
+  'dark-heat-4': '#d4a359'
 typography:
   hero-headline:
     fontFamily: "Newsreader, Noto Serif SC, 'Songti SC', 'STSong', Georgia, serif"
@@ -164,7 +174,7 @@ components:
 
 一座具有独立刊物质感的个人写作与产品构建空间。深色主题（默认）以「深夜墨纸与古铜金」呈现沉静、温润的夜读画廊氛围；浅色主题以「宣纸与松烟墨」配赭石印泥红，还原独立纸本杂志的克制优雅。
 
-全站采用单列居中的杂志架构，去除工具感侧栏，改用极简悬浮顶栏。**首页（`/`）定位为纯粹的个人主页**（非对称个人封面 Hero + 扉页名片板 + 核心关注方向三列编排 + 技术边界图谱 + 漫游入口），**文章归档与主题筛选独立承载于 `/writing`**（主打最新刊载 + 编排索引行），保持访问者第一眼聚焦于「人」而非堆砌文章列表。极细单线分隔、手写签名、衬线大标题、细腻纸面噪点与克制的微动效共同构成作者性。
+全站采用单列居中的画廊级留白与建筑线条宫格（Architectural Line Grid）架构，去除工具感侧栏，改用极简悬浮顶栏，并以贯穿顶栏、正文与页脚的 `1120px` 连续左右纵轨、横竖交点 `+` 十字刻度与首屏极浅哑光制图方格建立秩序。**首页（`/`）采用大块留白的两段式个人主页设计**：上方为左对齐的非对称封面宣言（右侧留出克制的呼吸负空间，不堆砌卡片或标签墙），下方以单细线宫格三联指标带（年度热度 `xx.x°`、活跃天数、最长连续）与通透 GitHub 热度热力图衔接；**文章归档与主题筛选独立承载于 `/writing`**（主打最新刊载 + 编排索引行），「关于我」完整自述位于 `/articles/about`。极细单线宫格、手写签名、衬线大标题、细腻纸面噪点与大面积留白共同构成作者性。
 
 依据为 `app/globals.css`、`app/layout.tsx`、`app/page.tsx`、`app/writing/page.tsx`、`app/articles/[slug]/page.tsx`、`app/not-found.tsx` 与 `components/` 下的组件。上方 token 与源代码保持同步，运行时通过 `:root` / `.dark` CSS 变量整组切换。
 
@@ -172,8 +182,8 @@ components:
 
 - **双主题温润纸墨**：深色黑曜墨纸配古铜金（`#d4a359`），浅色暖棉宣纸配松烟墨与印泥赭石（`#9e532b`）。
 - **杂志级多字体编排**：`Newsreader`（光学字号可变衬线）+ `Noto Serif SC` 负责大号展示与文章标题，中英光学字重协调且避免对中文宋体施加伪斜体；`Inter` + `Noto Sans SC` 负责清晰统一的界面与导语；`Newsreader` + `Noto Sans SC` 负责中英混排长文正文；`JetBrains Mono` 负责期号、路径、日期、阅读时长与代码。
-- **个人主页与写作空间分离**：`/` 为个人门面主页（封面宣言、扉页名片板、关注领域、技术栈与探索入口），`/writing` 为独立文章归档页，`/articles/[slug]` 为长文阅读页。
-- **单细线分隔与细腻纸感**：以克制的 `1px` 单细线、建筑角标、微弱纸面纹理与柔和画廊聚光建立层次，不使用粗重双线、廉价霓虹或浮夸阴影。
+- **画廊留白个人主页与写作空间分离**：`/` 仅保留大留白封面宣言、静默链接行（写作空间、关于我、GitHub、微信公众号一键复制）与无框 GitHub 热力图；`/writing` 为独立文章归档页，`/articles/[slug]` 为长文阅读页。
+- **建筑线条宫格与纯净哑光纸感**：参考 Vite 文档站的线条宫格结构，以贯穿全站的 `1px` 连续左右纵轨、横竖交点 `+` 十字刻度、首屏 `64px` 哑光制图细格与热力图三联细线指标格建立克制的工程秩序，不使用背景光晕渐变、堆砌卡片、粗重双线或浮夸阴影。
 
 ## Colors
 
@@ -208,9 +218,9 @@ components:
 
 ## Layout
 
-- **整体容器**：全站统一使用 `--container-max: 1120px` 与左右内边距 `--container-pad: clamp(20px, 4vw, 48px)`，确保顶栏、个人主页、写作归档页、文章阅读页、404 页与页脚严格对齐同一左右视觉基准线。
+- **整体容器与连续线条宫格**：全站统一使用 `--container-max: 1120px` 与左右内边距 `--container-pad: clamp(20px, 4vw, 48px)`。在视口 `> 700px` 时，顶栏（`.site-header-inner`）、个人主页（`.home-page`）、写作归档页（`.writing-page`）、文章阅读页（`.reading-page`）、404 页（`.not-found-page`）与页脚（`.site-footer-inner`）均带有贯穿到底的左右 `1px solid var(--rule)` 结构纵轨；首屏底轨与页脚顶轨交点处点缀 `11px` 细线 `+` 十字刻度（`.grid-crosshair`）。
 - **悬浮顶栏 (`.site-header`)**：高度 `74px`（移动端 `62px`），三栏网格（左签名、中导航、右 RSS + 主题切换），97% 不透明纸面毛玻璃叠加细底线。
-- **个人主页（`/`）**：顶部单底线日期行（`hero-dateline`）+ 非对称封面（`1.28fr / 0.88fr`，左宣言与行动入口、右扉页名片板 `FolioPlate`）；下方依次衔接三列核心关注方向（`.pillars-grid`）、技术与探索边界清单（`.stack-table`）及两列探索入口卡片（`.portals-grid` + `.connect-strip`）。访问旧的 `/?tag=...` 链接时自动重定向至 `/writing?tag=...`。
+- **个人主页（`/`）**：两段式大留白宫格编排——上方 `.hero-gallery` 在极浅 `64px × 64px` 哑光制图方格底纹上呈现左对齐宣言（内容最大宽 `680px`，右侧自然留空）与精简链接行（写作空间 CTA、关于我、GitHub、公众号一键复制）；下方 `.activity-gallery` 以三联单细线宫格指标条（`.heatmap-metrics`）与全宽通透的 GitHub 热度热力图组成。访问旧的 `/?tag=...` 链接时自动重定向至 `/writing?tag=...`。
 - **文章归档页（`/writing`）**：独立写作页头 + 主题筛选标签，默认视图将最新一篇呈现为两列主打版块（`.featured-essay`），其余文章以三列细线索引行（斜体序号 + 标题摘要元信息 + 右侧日期与阅读时长）排列。
 - **阅读页 (`.reading-page`)**：与全站共享 `1120px` 统一容器宽度；文章不含目录（标题少于 3 个）时正文与代码块直接对齐全站左右基准线；标题达到 3 个以上且视口 `>= 1180px` 时（`data-has-toc="true"`）在同宽容器内分为 `minmax(0, 1fr)` 正文 + `56px` 间隔 + `220px` 右侧粘滞目录栏。
 
@@ -218,19 +228,21 @@ components:
 
 | 范围        | 行为                                                                                     |
 | ----------- | ---------------------------------------------------------------------------------------- |
-| >= 1180px   | 完整非对称封面、主打文章两列展开、文章页显示右侧粘滞目录                                 |
-| 701–960px   | 首屏封面与主打文章转为纵向单列，保留扉页档案板与完整索引                                 |
-| <= 700px    | 顶栏高 `62px`（签名缩小至 `24px`，主题切换收敛为纯图标按钮，隐藏顶栏 RSS 图标）；首屏字号收紧；索引行转为序号 + 内容两列并内联日期；文章页隐藏底栏签名 |
+| >= 1180px   | 大留白非对称个人主页、主打文章两列展开、文章页有目录时显示右侧粘滞目录                   |
+| 701–960px   | 主打文章转为纵向单列，保留大留白首屏与全宽无滚动条热力图                                 |
+| <= 700px    | 顶栏高 `62px`（签名缩小至 `24px`，主题切换收敛为纯图标按钮，隐藏顶栏 RSS 与 GitHub 外链）；隐藏外侧纵轨与交点十字刻度；首屏留白与字号收紧；热力图三联指标格折为单列，热力图内部可轻扫且隐藏滚动条；索引行转为序号 + 内容两列并内联日期；文章页隐藏底栏签名 |
 
 ## Elevation & Depth
 
-延续编辑出版物的平面克制，不使用高饱和投影、粗重双线或 3D 卡片翻转。层次由 `background`、`surface`、`code` 三档温润色面、`1px` 单细线、超低透明度纸面颗粒（`.paper-grain`）、柔和环境光晕（`.ambient-backdrop`）及扉页板的鼠标跟随微光共同建立。
+延续编辑出版物的平面克制，不使用装饰性背景渐变、光晕、高饱和投影、粗重双线或 3D 翻转。层次由大块留白、纯粹哑光的 `background` / `surface` / `code` 三档温润色面、`1px` 单细线与超低透明度纸面颗粒（`.paper-grain`）共同建立。
 
 ## Components
 
-- **Brand signature**：定制单线手写体签名 SVG（`components/brand-signature.tsx`，致敬 antfu.me 流畅钢笔笔触与 `pathLength` / `stroke-dashoffset` 逐笔绘制动效，`prefers-reduced-motion` 下直接静态完整呈现），出现在顶栏、扉页档案板、文章结尾印记与页脚。
+- **Brand signature**：定制单线手写体签名 SVG（`components/brand-signature.tsx`，致敬 antfu.me 流畅钢笔笔触与 `pathLength` / `stroke-dashoffset` 逐笔绘制动效，`prefers-reduced-motion` 下直接静态完整呈现），出现在顶栏、文章结尾印记与页脚。
 - **Editorial CTA / Outline link**：主行动按钮采用高对比墨底反白（悬停转为强调色并平滑右移箭头）；次行动按钮为 `rule-strong` 细描边。
-- **Folio plate (`components/editorial-motion.tsx`)**：带四角定位线、印章标签与柔和指针聚光的作者档案板。
+- **Snowfall (`components/snowfall.tsx`)**：全站克制的冬日落雪画布层（`position: fixed; pointer-events: none; z-index: 35`），以三层景深轻缓飘落并随深/浅主题自动切换色温（深色墨夜为暖骨白与少量古铜微光，浅色宣纸为柔和灰褐与赭石微点）；页面后台时自动暂停渲染，`prefers-reduced-motion: reduce` 下完全关闭。
+- **WeChatCopyButton (`components/wechat-copy-button.tsx`) & 链接图标规范**：页脚导航（主页、文章索引、关于我、微信公众号、RSS、GitHub）、首页链接行、顶栏 GitHub 外链与热力图指标标题统一搭配 `14px` / `13px` 细线图标（`lucide-react` `strokeWidth={1.5}` 与 `@icons-pack/react-simple-icons` 品牌图标，默认 `opacity: 0.78`，悬停提亮至 `1`）；公众号按钮（`编程进阶录`）支持一键复制、内联状态切换与无障碍播报。
+- **GitHubHeatmap (`components/github-heatmap.tsx` / `components/github-contributions.tsx`)**：在服务端按小时增量缓存（`revalidate: 3600`）拉取 GitHub 贡献日历，在 `lib/github.ts` 中内部换算为单日热度（`0°–100°`）与年度综合热度（`0.0°–100.0°`），页面不展示计算公式，以三联单细线宫格指标条（年度热度、活跃天数、最长连续）与同主题 5 级暖色阶（`--heat-0..4`）呈现；支持鼠标悬停、点击与键盘焦点检查每日热度读数（`YYYY.MM.DD · xx 度`），图例以 `0°–100°` 标识，隐藏所有横向滚动条并在移动端支持轻扫且自动定位至近期月份，离线时降级为静态直链卡片。
 - **Featured essay & Archive row**：最新刊载带顶部 `2px` 强调色从左向右扫入动效与大号斜体期号；归档行展示斜体序号、标题、摘要、标签、阅读时长与等宽日期。
 - **Code block / Reading TOC / Zoom image / Back to top / Reading progress**：保留完整无障碍与交互能力（语言头栏、长行自动换行、40 行折叠、复制反馈与降级选中、滑动目录指示条、纸面遮罩图片放大、滚动进度条），配色与圆角全面同步至 Editorial Atelier 体系。
 

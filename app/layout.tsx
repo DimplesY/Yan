@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { Inter, JetBrains_Mono, Newsreader, Noto_Sans_SC, Noto_Serif_SC } from 'next/font/google'
-import { Rss } from 'lucide-react'
+import { BookOpen, House, Rss, UserRound } from 'lucide-react'
+import { SiGithub } from '@icons-pack/react-simple-icons'
 import 'react-medium-image-zoom/dist/styles.css'
 import Link from 'next/link'
 import { BackToTop } from '@/components/back-to-top'
@@ -8,7 +9,9 @@ import { BrandSignature } from '@/components/brand-signature'
 import { MotionProvider } from '@/components/editorial-motion'
 import { ReadingProgress } from '@/components/reading-progress'
 import { SiteNav } from '@/components/site-nav'
+import { Snowfall } from '@/components/snowfall'
 import { ThemeToggle } from '@/components/theme-toggle'
+import { WeChatCopyButton } from '@/components/wechat-copy-button'
 import { ThemeProvider } from '@/providers/theme-provider'
 import { DEFAULT_RSS_CONFIG } from '@/lib/rss-utils'
 import './globals.css'
@@ -76,7 +79,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             <a href="#main-content" className="skip-link">
               跳到正文
             </a>
-            <div className="ambient-backdrop" aria-hidden="true" />
+            <Snowfall />
             <div className="paper-grain" aria-hidden="true" />
             <div className="editorial-shell">
               <ReadingProgress />
@@ -101,6 +104,8 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
 
               <footer className="site-footer">
                 <div className="site-footer-inner">
+                  <span className="grid-crosshair grid-crosshair-tl" aria-hidden="true" />
+                  <span className="grid-crosshair grid-crosshair-tr" aria-hidden="true" />
                   <div className="footer-brand-col">
                     <Link href="/" className="footer-brand" aria-label="回到 Dimples Yan 首页">
                       <BrandSignature className="footer-signature" animated={false} />
@@ -112,23 +117,29 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
                   <div className="footer-meta-col">
                     <nav className="footer-links" aria-label="页脚导航">
                       <Link href="/" className="text-link">
-                        主页
+                        <House aria-hidden="true" strokeWidth={1.5} className="link-icon" />
+                        <span>主页</span>
                       </Link>
                       <Link href="/writing" className="text-link">
-                        文章索引
+                        <BookOpen aria-hidden="true" strokeWidth={1.5} className="link-icon" />
+                        <span>文章索引</span>
                       </Link>
                       <Link href="/articles/about" className="text-link">
-                        关于我
+                        <UserRound aria-hidden="true" strokeWidth={1.5} className="link-icon" />
+                        <span>关于我</span>
                       </Link>
+                      <WeChatCopyButton showIcon />
                       <a href="/rss.xml" className="text-link">
-                        RSS 订阅 ↗
+                        <Rss aria-hidden="true" strokeWidth={1.5} className="link-icon" />
+                        <span>RSS 订阅 ↗</span>
                       </a>
                       <a
                         href="https://github.com/DimplesY"
                         className="text-link"
                         target="_blank"
                         rel="noopener noreferrer">
-                        GitHub ↗
+                        <SiGithub aria-hidden="true" size={14} className="link-icon" />
+                        <span>GitHub ↗</span>
                       </a>
                     </nav>
                     <p className="footer-colophon">

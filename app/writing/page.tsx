@@ -179,7 +179,8 @@ export default async function WritingPage({ searchParams }: Props) {
             <div className="index-footnote">
               <span>按发布日期从新到旧排列</span>
               <a href="/rss.xml" className="text-link">
-                订阅 RSS 获取更新 ↗
+                <Rss aria-hidden="true" strokeWidth={1.5} className="link-icon" />
+                <span>订阅 RSS 获取更新 ↗</span>
               </a>
             </div>
           </>

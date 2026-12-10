@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-30T08:43:47.641Z",
+  "generatedAt": "2026-12-07T14:28:23.843Z",
   "title": "Design System: DimplesY",
   "extensions": {
     "colorMeta": {
@@ -543,6 +543,156 @@
           "color-mix(in oklch, #cda0b3 30%, white)",
           "color-mix(in oklch, #cda0b3 10%, white)"
         ]
+      },
+      "light-heat-0": {
+        "role": "neutral",
+        "displayName": "浅色 · 热力图 0 级",
+        "canonical": "#e7dfd1",
+        "tonalRamp": [
+          "color-mix(in oklch, #e7dfd1 30%, black)",
+          "color-mix(in oklch, #e7dfd1 52%, black)",
+          "color-mix(in oklch, #e7dfd1 74%, black)",
+          "color-mix(in oklch, #e7dfd1 98%, black)",
+          "color-mix(in oklch, #e7dfd1 78%, white)",
+          "color-mix(in oklch, #e7dfd1 54%, white)",
+          "color-mix(in oklch, #e7dfd1 30%, white)",
+          "color-mix(in oklch, #e7dfd1 10%, white)"
+        ]
+      },
+      "light-heat-1": {
+        "role": "primary",
+        "displayName": "浅色 · 热力图 1 级",
+        "canonical": "#dec4b1",
+        "tonalRamp": [
+          "color-mix(in oklch, #dec4b1 30%, black)",
+          "color-mix(in oklch, #dec4b1 52%, black)",
+          "color-mix(in oklch, #dec4b1 74%, black)",
+          "color-mix(in oklch, #dec4b1 98%, black)",
+          "color-mix(in oklch, #dec4b1 78%, white)",
+          "color-mix(in oklch, #dec4b1 54%, white)",
+          "color-mix(in oklch, #dec4b1 30%, white)",
+          "color-mix(in oklch, #dec4b1 10%, white)"
+        ]
+      },
+      "light-heat-2": {
+        "role": "primary",
+        "displayName": "浅色 · 热力图 2 级",
+        "canonical": "#cb9879",
+        "tonalRamp": [
+          "color-mix(in oklch, #cb9879 30%, black)",
+          "color-mix(in oklch, #cb9879 52%, black)",
+          "color-mix(in oklch, #cb9879 74%, black)",
+          "color-mix(in oklch, #cb9879 98%, black)",
+          "color-mix(in oklch, #cb9879 78%, white)",
+          "color-mix(in oklch, #cb9879 54%, white)",
+          "color-mix(in oklch, #cb9879 30%, white)",
+          "color-mix(in oklch, #cb9879 10%, white)"
+        ]
+      },
+      "light-heat-3": {
+        "role": "primary",
+        "displayName": "浅色 · 热力图 3 级",
+        "canonical": "#b56e49",
+        "tonalRamp": [
+          "color-mix(in oklch, #b56e49 30%, black)",
+          "color-mix(in oklch, #b56e49 52%, black)",
+          "color-mix(in oklch, #b56e49 74%, black)",
+          "color-mix(in oklch, #b56e49 98%, black)",
+          "color-mix(in oklch, #b56e49 78%, white)",
+          "color-mix(in oklch, #b56e49 54%, white)",
+          "color-mix(in oklch, #b56e49 30%, white)",
+          "color-mix(in oklch, #b56e49 10%, white)"
+        ]
+      },
+      "light-heat-4": {
+        "role": "primary",
+        "displayName": "浅色 · 热力图 4 级",
+        "canonical": "#9e532b",
+        "tonalRamp": [
+          "color-mix(in oklch, #9e532b 30%, black)",
+          "color-mix(in oklch, #9e532b 52%, black)",
+          "color-mix(in oklch, #9e532b 74%, black)",
+          "color-mix(in oklch, #9e532b 98%, black)",
+          "color-mix(in oklch, #9e532b 78%, white)",
+          "color-mix(in oklch, #9e532b 54%, white)",
+          "color-mix(in oklch, #9e532b 30%, white)",
+          "color-mix(in oklch, #9e532b 10%, white)"
+        ]
+      },
+      "dark-heat-0": {
+        "role": "neutral",
+        "displayName": "深色 · 热力图 0 级",
+        "canonical": "#1c1a16",
+        "tonalRamp": [
+          "color-mix(in oklch, #1c1a16 30%, black)",
+          "color-mix(in oklch, #1c1a16 52%, black)",
+          "color-mix(in oklch, #1c1a16 74%, black)",
+          "color-mix(in oklch, #1c1a16 98%, black)",
+          "color-mix(in oklch, #1c1a16 78%, white)",
+          "color-mix(in oklch, #1c1a16 54%, white)",
+          "color-mix(in oklch, #1c1a16 30%, white)",
+          "color-mix(in oklch, #1c1a16 10%, white)"
+        ]
+      },
+      "dark-heat-1": {
+        "role": "primary",
+        "displayName": "深色 · 热力图 1 级",
+        "canonical": "#3e3322",
+        "tonalRamp": [
+          "color-mix(in oklch, #3e3322 30%, black)",
+          "color-mix(in oklch, #3e3322 52%, black)",
+          "color-mix(in oklch, #3e3322 74%, black)",
+          "color-mix(in oklch, #3e3322 98%, black)",
+          "color-mix(in oklch, #3e3322 78%, white)",
+          "color-mix(in oklch, #3e3322 54%, white)",
+          "color-mix(in oklch, #3e3322 30%, white)",
+          "color-mix(in oklch, #3e3322 10%, white)"
+        ]
+      },
+      "dark-heat-2": {
+        "role": "primary",
+        "displayName": "深色 · 热力图 2 级",
+        "canonical": "#6d5631",
+        "tonalRamp": [
+          "color-mix(in oklch, #6d5631 30%, black)",
+          "color-mix(in oklch, #6d5631 52%, black)",
+          "color-mix(in oklch, #6d5631 74%, black)",
+          "color-mix(in oklch, #6d5631 98%, black)",
+          "color-mix(in oklch, #6d5631 78%, white)",
+          "color-mix(in oklch, #6d5631 54%, white)",
+          "color-mix(in oklch, #6d5631 30%, white)",
+          "color-mix(in oklch, #6d5631 10%, white)"
+        ]
+      },
+      "dark-heat-3": {
+        "role": "primary",
+        "displayName": "深色 · 热力图 3 级",
+        "canonical": "#a27d42",
+        "tonalRamp": [
+          "color-mix(in oklch, #a27d42 30%, black)",
+          "color-mix(in oklch, #a27d42 52%, black)",
+          "color-mix(in oklch, #a27d42 74%, black)",
+          "color-mix(in oklch, #a27d42 98%, black)",
+          "color-mix(in oklch, #a27d42 78%, white)",
+          "color-mix(in oklch, #a27d42 54%, white)",
+          "color-mix(in oklch, #a27d42 30%, white)",
+          "color-mix(in oklch, #a27d42 10%, white)"
+        ]
+      },
+      "dark-heat-4": {
+        "role": "primary",
+        "displayName": "深色 · 热力图 4 级",
+        "canonical": "#d4a359",
+        "tonalRamp": [
+          "color-mix(in oklch, #d4a359 30%, black)",
+          "color-mix(in oklch, #d4a359 52%, black)",
+          "color-mix(in oklch, #d4a359 74%, black)",
+          "color-mix(in oklch, #d4a359 98%, black)",
+          "color-mix(in oklch, #d4a359 78%, white)",
+          "color-mix(in oklch, #d4a359 54%, white)",
+          "color-mix(in oklch, #d4a359 30%, white)",
+          "color-mix(in oklch, #d4a359 10%, white)"
+        ]
       }
     },
     "shadows": [],
@@ -680,12 +830,12 @@
   ],
   "narrative": {
     "northStar": "Editorial Atelier · 独立数字出版物",
-    "overview": "一座具有独立刊物质感的个人主页与写作空间。深色主题（默认）以深夜墨纸与古铜金呈现温润夜读画廊氛围；浅色主题以暖棉宣纸与松烟墨配印泥赭石还原独立纸本杂志的克制优雅。首页（/）专注呈现个人名片、关注方向与技术边界，文章归档独立承载于 /writing。",
+    "overview": "一座具有画廊级留白、建筑线条宫格与独立刊物质感的个人主页与写作空间。深色主题（默认）以深夜墨纸与古铜金呈现温润夜读氛围；浅色主题以暖棉宣纸与松烟墨配印泥赭石还原独立纸本杂志的克制优雅。全站由贯穿顶栏、正文与页脚的 1120px 连续单细线纵轨与交点十字刻度构建秩序；首页（/）以大块留白呈现封面宣言与以度数（°）表达的 GitHub 热度热力图，文章归档独立承载于 /writing。",
     "keyCharacteristics": [
       "深夜墨纸 + 古铜金 / 暖棉宣纸 + 印泥赭石双主题。",
       "Newsreader + Noto Serif SC 光学字号衬线标题搭配 Inter + Noto Sans SC 界面字体与 JetBrains Mono 元数据。",
-      "个人主页（/）与文章归档（/writing）清晰分离，顶栏悬浮导航串联全站。",
-      "极细单线分隔、建筑角标、细腻纸面颗粒与克制微动效。"
+      "大块留白两段式个人主页（/）与独立文章归档（/writing）清晰分离，顶栏悬浮导航串联全站。",
+      "Vite 风格建筑线条宫格（1120px 连续纵轨、交点十字刻度、首屏哑光制图方格与三联细线指标格），无装饰光晕渐变。"
     ],
     "rules": [
       {

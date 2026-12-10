@@ -2,6 +2,7 @@
 
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
+import { SiGithub } from '@icons-pack/react-simple-icons'
 
 export function SiteNav() {
   const pathname = usePathname()
@@ -27,7 +28,8 @@ export function SiteNav() {
         关于
       </Link>
       <a href="https://github.com/DimplesY" target="_blank" rel="noopener noreferrer" className="nav-ext-link">
-        GitHub
+        <SiGithub aria-hidden="true" size={13} className="link-icon" />
+        <span>GitHub</span>
         <span aria-hidden="true" className="nav-external">
           ↗
         </span>
