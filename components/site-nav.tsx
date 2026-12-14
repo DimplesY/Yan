@@ -7,6 +7,7 @@ import { SiGithub } from '@icons-pack/react-simple-icons'
 export function SiteNav() {
   const pathname = usePathname()
   const isHome = pathname === '/'
+  const isProjects = pathname === '/projects' || pathname.startsWith('/projects/')
   const isAbout = pathname === '/articles/about'
   const isWriting = pathname === '/writing' || (pathname.startsWith('/articles/') && !isAbout)
 
@@ -14,6 +15,12 @@ export function SiteNav() {
     <nav className="site-nav" aria-label="主导航">
       <Link href="/" className={isHome ? 'active' : undefined} aria-current={isHome ? 'page' : undefined}>
         主页
+      </Link>
+      <Link
+        href="/projects"
+        className={isProjects ? 'active' : undefined}
+        aria-current={isProjects ? 'page' : undefined}>
+        作品
       </Link>
       <Link
         href="/writing"

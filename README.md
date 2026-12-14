@@ -63,7 +63,7 @@ tags:
 ```sh
 pnpm exec tsc --noEmit
 pnpm lint
-pnpm exec tsx --test tests/articles.test.ts tests/markdown-code.test.tsx tests/toc.test.ts tests/zoom-image.test.tsx tests/github.test.ts
+pnpm exec tsx --test tests/articles.test.ts tests/markdown-code.test.tsx tests/toc.test.ts tests/zoom-image.test.tsx tests/github.test.ts tests/projects.test.ts
 ```
 
 涉及路由、元数据或 RSS 的改动，再运行 `pnpm build` 检查生产构建；可用脚本以 [package.json](package.json) 为准。

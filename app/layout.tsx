@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import { Inter, JetBrains_Mono, Newsreader, Noto_Sans_SC, Noto_Serif_SC } from 'next/font/google'
-import { BookOpen, House, Rss, UserRound } from 'lucide-react'
+import { BookOpen, House, Layers, Rss, UserRound } from 'lucide-react'
 import { SiGithub } from '@icons-pack/react-simple-icons'
 import 'react-medium-image-zoom/dist/styles.css'
 import Link from 'next/link'
@@ -119,6 +119,10 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
                       <Link href="/" className="text-link">
                         <House aria-hidden="true" strokeWidth={1.5} className="link-icon" />
                         <span>主页</span>
+                      </Link>
+                      <Link href="/projects" className="text-link">
+                        <Layers aria-hidden="true" strokeWidth={1.5} className="link-icon" />
+                        <span>作品集</span>
                       </Link>
                       <Link href="/writing" className="text-link">
                         <BookOpen aria-hidden="true" strokeWidth={1.5} className="link-icon" />

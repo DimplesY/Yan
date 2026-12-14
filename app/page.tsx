@@ -1,7 +1,7 @@
 import { Suspense } from 'react'
 import Link from 'next/link'
 import { redirect } from 'next/navigation'
-import { ArrowRight, UserRound } from 'lucide-react'
+import { ArrowRight, Layers, UserRound } from 'lucide-react'
 import { SiGithub } from '@icons-pack/react-simple-icons'
 import { EditorialReveal } from '@/components/editorial-motion'
 import { GitHubContributionsSection, GitHubContributionsSkeleton } from '@/components/github-contributions'
@@ -44,6 +44,10 @@ export default async function HomePage({ searchParams }: Props) {
             <Link href="/writing" className="editorial-cta">
               <span>进入写作空间</span>
               <ArrowRight aria-hidden="true" strokeWidth={1.6} className="cta-arrow" />
+            </Link>
+            <Link href="/projects" className="text-link hero-quiet-link">
+              <Layers aria-hidden="true" strokeWidth={1.5} className="link-icon" />
+              <span>作品集</span>
             </Link>
             <Link href="/articles/about" className="text-link hero-quiet-link">
               <UserRound aria-hidden="true" strokeWidth={1.5} className="link-icon" />

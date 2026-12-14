@@ -1025,6 +1025,319 @@ dd {
 }
 
 /* ==========================================================================
+   Portfolio Page (/projects) · Architectural Folio Plates
+   ========================================================================== */
+.projects-page {
+  flex: 1;
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0;
+  border-left: 1px solid var(--rule);
+  border-right: 1px solid var(--rule);
+}
+
+.projects-hero {
+  position: relative;
+  padding: clamp(32px, 5vw, 56px) var(--container-pad) clamp(44px, 6.5vw, 68px);
+  border-bottom: 1px solid var(--rule);
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      color-mix(in srgb, var(--rule) 44%, transparent) 0 1px,
+      transparent 1px 64px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      color-mix(in srgb, var(--rule) 44%, transparent) 0 1px,
+      transparent 1px 64px
+    );
+  background-position: -1px -1px;
+}
+
+.projects-hero-inner {
+  position: relative;
+  z-index: 1;
+}
+
+.projects-hero-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px 36px;
+  flex-wrap: wrap;
+  padding-top: clamp(28px, 4vw, 44px);
+}
+
+.projects-hero-head h1 {
+  font-family: var(--serif-display);
+  font-size: clamp(38px, 5.2vw, 58px);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.projects-hero-head h1 span {
+  color: var(--accent);
+}
+
+.projects-hero-lead {
+  margin-top: 16px;
+  max-width: 580px;
+  font-family: var(--sans);
+  font-size: 15.5px;
+  line-height: 1.88;
+  letter-spacing: 0.01em;
+  color: var(--muted);
+  text-wrap: pretty;
+}
+
+.projects-metrics {
+  display: grid;
+  grid-template-columns: 1.15fr 1.15fr 1.4fr;
+  border-bottom: 1px solid var(--rule);
+}
+
+.projects-metric-cell {
+  padding: 24px var(--container-pad);
+  border-right: 1px solid var(--rule);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.projects-metric-cell:last-child {
+  border-right: 0;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-bottom: 1px solid var(--rule);
+}
+
+.project-card-slot {
+  display: flex;
+  min-width: 0;
+  border-right: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+}
+
+.project-card-slot:nth-child(2n) {
+  border-right: 0;
+}
+
+.project-card-slot:nth-last-child(1),
+.project-card-slot:nth-last-child(2):nth-child(odd) {
+  border-bottom: 0;
+}
+
+.project-card {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  min-height: 360px;
+  padding: clamp(32px, 4.2vw, 48px) var(--container-pad) clamp(26px, 3.2vw, 34px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 32px;
+  transition: background 220ms ease;
+}
+
+.project-card::before {
+  content: '';
+  position: absolute;
+  inset: -1px 0 auto 0;
+  height: 2px;
+  background: var(--accent);
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  transition: transform 360ms cubic-bezier(0.22, 1, 0.36, 1);
+  z-index: 2;
+}
+
+.project-card:hover {
+  background: color-mix(in srgb, var(--surface) 60%, transparent);
+}
+
+.project-card:hover::before,
+.project-card:focus-within::before {
+  transform: scaleX(1);
+}
+
+.project-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 14px;
+  flex-wrap: wrap;
+}
+
+.project-id-group {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.project-index {
+  font-family: var(--serif-display);
+  font-style: italic;
+  font-size: 28px;
+  line-height: 1;
+  color: var(--accent);
+}
+
+.project-category {
+  font: 10.5px/1.5 var(--mono);
+  letter-spacing: 0.12em;
+  color: var(--muted);
+}
+
+.project-repo-badges {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.project-meta-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 8px;
+  border: 1px solid var(--rule);
+  border-radius: 2px;
+  background: color-mix(in srgb, var(--surface) 70%, transparent);
+  font: 11px/1.6 var(--mono);
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+}
+
+.project-card-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.project-title {
+  font-family: var(--serif-display);
+  font-size: clamp(26px, 2.6vw, 32px);
+  font-weight: 500;
+  line-height: 1.26;
+  letter-spacing: -0.015em;
+  color: var(--foreground);
+}
+
+.project-title-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  transition: color 180ms ease;
+}
+
+.project-card:hover .project-title-link,
+.project-title-link:hover {
+  color: var(--accent);
+}
+
+.project-title-arrow {
+  width: 18px;
+  height: 18px;
+  flex: none;
+  opacity: 0.55;
+  transform: translate(-2px, 2px);
+  transition:
+    opacity 200ms ease,
+    transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.project-card:hover .project-title-arrow,
+.project-title-link:focus-visible .project-title-arrow {
+  opacity: 1;
+  transform: translate(1px, -1px);
+}
+
+.project-summary {
+  margin-top: 14px;
+  font-size: 14.5px;
+  line-height: 1.85;
+  color: var(--muted);
+  text-wrap: pretty;
+}
+
+.project-stack-list {
+  list-style: none;
+  margin: 24px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.project-stack-tag {
+  padding: 2px 9px;
+  border: 1px solid var(--rule);
+  border-radius: 2px;
+  background: transparent;
+  font: 11px/1.6 var(--mono);
+  color: var(--muted);
+  transition:
+    border-color 180ms ease,
+    color 180ms ease;
+}
+
+.project-card:hover .project-stack-tag {
+  border-color: var(--rule-strong);
+  color: var(--foreground);
+}
+
+.project-card-footer {
+  padding-top: 18px;
+  border-top: 1px solid var(--rule);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 18px;
+  flex-wrap: wrap;
+  font-size: 13px;
+}
+
+.project-repo-link {
+  color: var(--foreground);
+}
+
+.project-cmd-link {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font: inherit;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.project-cmd-link[data-copied='true'] {
+  color: var(--accent);
+}
+
+.projects-closing {
+  padding: clamp(32px, 5vw, 48px) var(--container-pad);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 24px;
+  flex-wrap: wrap;
+  font-size: 13.5px;
+}
+
+.projects-closing-text {
+  font: 12px/1.6 var(--mono);
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+
+/* ==========================================================================
    Dedicated Writing Archive Page (/writing)
    ========================================================================== */
 .writing-page {
@@ -2399,6 +2712,23 @@ a.meta-tag-chip:hover {
    Responsive Breakpoints
    ========================================================================== */
 @media (max-width: 960px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card-slot {
+    border-right: 0;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .project-card-slot:last-child {
+    border-bottom: 0;
+  }
+
+  .project-card {
+    min-height: 0;
+  }
+
   .featured-essay {
     grid-template-columns: 1fr;
     gap: 22px;
@@ -2433,6 +2763,7 @@ a.meta-tag-chip:hover {
 
   .site-header-inner,
   .home-page,
+  .projects-page,
   .writing-page,
   .reading-page,
   .not-found-page,
@@ -2452,7 +2783,7 @@ a.meta-tag-chip:hover {
   }
 
   .site-nav {
-    gap: 18px;
+    gap: 14px;
     font-size: 13px;
     justify-content: flex-end;
   }
@@ -2564,6 +2895,34 @@ a.meta-tag-chip:hover {
 
   .heatmap-fallback {
     padding: 24px var(--container-pad);
+  }
+
+  .projects-hero {
+    padding: 28px var(--container-pad) 38px;
+    background-size: 48px 48px;
+  }
+
+  .projects-metrics {
+    grid-template-columns: 1fr;
+  }
+
+  .projects-metric-cell {
+    padding: 18px var(--container-pad);
+    border-right: 0;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .projects-metric-cell:last-child {
+    border-bottom: 0;
+  }
+
+  .project-card {
+    padding: 28px var(--container-pad) 24px;
+    gap: 24px;
+  }
+
+  .projects-closing {
+    padding: 28px var(--container-pad) 40px;
   }
 
   .writing-masthead {

@@ -218,9 +218,10 @@ components:
 
 ## Layout
 
-- **整体容器与连续线条宫格**：全站统一使用 `--container-max: 1120px` 与左右内边距 `--container-pad: clamp(20px, 4vw, 48px)`。在视口 `> 700px` 时，顶栏（`.site-header-inner`）、个人主页（`.home-page`）、写作归档页（`.writing-page`）、文章阅读页（`.reading-page`）、404 页（`.not-found-page`）与页脚（`.site-footer-inner`）均带有贯穿到底的左右 `1px solid var(--rule)` 结构纵轨；首屏底轨与页脚顶轨交点处点缀 `11px` 细线 `+` 十字刻度（`.grid-crosshair`）。
-- **悬浮顶栏 (`.site-header`)**：高度 `74px`（移动端 `62px`），三栏网格（左签名、中导航、右 RSS + 主题切换），97% 不透明纸面毛玻璃叠加细底线。
-- **个人主页（`/`）**：两段式大留白宫格编排——上方 `.hero-gallery` 在极浅 `64px × 64px` 哑光制图方格底纹上呈现左对齐宣言（内容最大宽 `680px`，右侧自然留空）与精简链接行（写作空间 CTA、关于我、GitHub、公众号一键复制）；下方 `.activity-gallery` 以三联单细线宫格指标条（`.heatmap-metrics`）与全宽通透的 GitHub 热度热力图组成。访问旧的 `/?tag=...` 链接时自动重定向至 `/writing?tag=...`。
+- **整体容器与连续线条宫格**：全站统一使用 `--container-max: 1120px` 与左右内边距 `--container-pad: clamp(20px, 4vw, 48px)`。在视口 `> 700px` 时，顶栏（`.site-header-inner`）、个人主页（`.home-page`）、作品集页（`.projects-page`）、写作归档页（`.writing-page`）、文章阅读页（`.reading-page`）、404 页（`.not-found-page`）与页脚（`.site-footer-inner`）均带有贯穿到底的左右 `1px solid var(--rule)` 结构纵轨；首屏底轨、作品展板底轨与页脚顶轨交点处点缀 `11px` 细线 `+` 十字刻度（`.grid-crosshair`）。
+- **悬浮顶栏 (`.site-header`)**：高度 `74px`（移动端 `62px`），三栏网格（左签名、中导航含主页/作品/文章/关于/GitHub、右 RSS + 主题切换），97% 不透明纸面毛玻璃叠加细底线。
+- **个人主页（`/`）**：两段式大留白宫格编排——上方 `.hero-gallery` 在极浅 `64px × 64px` 哑光制图方格底纹上呈现左对齐宣言（内容最大宽 `680px`，右侧自然留空）与精简链接行（写作空间 CTA、作品集、关于我、GitHub、公众号一键复制）；下方 `.activity-gallery` 以三联单细线宫格指标条（`.heatmap-metrics`）与全宽通透的 GitHub 热度热力图组成。访问旧的 `/?tag=...` 链接时自动重定向至 `/writing?tag=...`。
+- **作品集页（`/projects`）**：沿用连续纵轨与首屏 `64px` 哑光制图底纹，上方为简洁页头与三联单细线统计带（`.projects-metrics`：收录作品数、实时 GitHub Star/Fork 总数、技术方向）；主体以克制留白的双列单细线宫格画廊（`.projects-grid` / `.project-card`，悬停顶部 `2px` 强调色扫入）陈列每个项目，仅保留编号、实时星标芯片、一句话简介、核心技术栈标签与「GitHub 仓库 / 一键复制启动命令」底栏。
 - **文章归档页（`/writing`）**：独立写作页头 + 主题筛选标签，默认视图将最新一篇呈现为两列主打版块（`.featured-essay`），其余文章以三列细线索引行（斜体序号 + 标题摘要元信息 + 右侧日期与阅读时长）排列。
 - **阅读页 (`.reading-page`)**：与全站共享 `1120px` 统一容器宽度；文章不含目录（标题少于 3 个）时正文与代码块直接对齐全站左右基准线；标题达到 3 个以上且视口 `>= 1180px` 时（`data-has-toc="true"`）在同宽容器内分为 `minmax(0, 1fr)` 正文 + `56px` 间隔 + `220px` 右侧粘滞目录栏。
 
@@ -243,6 +244,7 @@ components:
 - **Snowfall (`components/snowfall.tsx`)**：全站克制的冬日落雪画布层（`position: fixed; pointer-events: none; z-index: 35`），以三层景深轻缓飘落并随深/浅主题自动切换色温（深色墨夜为暖骨白与少量古铜微光，浅色宣纸为柔和灰褐与赭石微点）；页面后台时自动暂停渲染，`prefers-reduced-motion: reduce` 下完全关闭。
 - **WeChatCopyButton (`components/wechat-copy-button.tsx`) & 链接图标规范**：页脚导航（主页、文章索引、关于我、微信公众号、RSS、GitHub）、首页链接行、顶栏 GitHub 外链与热力图指标标题统一搭配 `14px` / `13px` 细线图标（`lucide-react` `strokeWidth={1.5}` 与 `@icons-pack/react-simple-icons` 品牌图标，默认 `opacity: 0.78`，悬停提亮至 `1`）；公众号按钮（`编程进阶录`）支持一键复制、内联状态切换与无障碍播报。
 - **GitHubHeatmap (`components/github-heatmap.tsx` / `components/github-contributions.tsx`)**：在服务端按小时增量缓存（`revalidate: 3600`）拉取 GitHub 贡献日历，在 `lib/github.ts` 中内部换算为单日热度（`0°–100°`）与年度综合热度（`0.0°–100.0°`），页面不展示计算公式，以三联单细线宫格指标条（年度热度、活跃天数、最长连续）与同主题 5 级暖色阶（`--heat-0..4`）呈现；支持鼠标悬停、点击与键盘焦点检查每日热度读数（`YYYY.MM.DD · xx 度`），图例以 `0°–100°` 标识，隐藏所有横向滚动条并在移动端支持轻扫且自动定位至近期月份，离线时降级为静态直链卡片。
+- **Project Gallery Card & CopyCommandButton (`app/projects/page.tsx` / `components/copy-command-button.tsx`)**：服务端按小时缓存（`revalidate = 3600`）同步仓库 Star/Fork 数据（离线自动静默降级），每件作品以双列单细线宫格卡片克制呈现，底栏提供 GitHub 源码入口与轻量一键复制启动命令按钮。
 - **Featured essay & Archive row**：最新刊载带顶部 `2px` 强调色从左向右扫入动效与大号斜体期号；归档行展示斜体序号、标题、摘要、标签、阅读时长与等宽日期。
 - **Code block / Reading TOC / Zoom image / Back to top / Reading progress**：保留完整无障碍与交互能力（语言头栏、长行自动换行、40 行折叠、复制反馈与降级选中、滑动目录指示条、纸面遮罩图片放大、滚动进度条），配色与圆角全面同步至 Editorial Atelier 体系。
 
