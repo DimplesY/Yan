@@ -2,9 +2,9 @@ import assert from 'node:assert/strict'
 import test from 'node:test'
 import { PORTFOLIO_PROJECTS, parseGitHubRepoStatsHtml, parseGitHubRepoStatsJson } from '../lib/projects'
 
-test('includes fastapi-ai-starter and uniapp-unocss-starter with valid repository links', () => {
+test('includes curated portfolio repositories with valid links', () => {
   const slugs = PORTFOLIO_PROJECTS.map((item) => item.slug)
-  assert.deepEqual(slugs, ['fastapi-ai-starter', 'uniapp-unocss-starter'])
+  assert.deepEqual(slugs, ['fastapi-ai-starter', 'uniapp-unocss-starter', 'mcp-gateway'])
 
   for (const project of PORTFOLIO_PROJECTS) {
     assert.match(project.repoUrl, /^https:\/\/github\.com\/DimplesY\/[a-z0-9-]+$/)

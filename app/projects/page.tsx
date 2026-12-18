@@ -9,7 +9,7 @@ export const revalidate = 3600
 
 export const metadata: Metadata = {
   title: '作品集',
-  description: 'DimplesY 的开源项目与工程脚手架：包含 fastapi-ai-starter 与 uniapp-unocss-starter 等开箱即用模板。',
+  description: 'DimplesY 的开源项目与个人作品：包含 fastapi-ai-starter、uniapp-unocss-starter 与 mcp-gateway。',
 }
 
 export default async function ProjectsPage() {
@@ -34,11 +34,11 @@ export default async function ProjectsPage() {
 
           <div className="projects-hero-head">
             <EditorialReveal delay={0.06} y={16}>
-              <p className="hero-kicker">Open Source &amp; Starters</p>
+              <p className="hero-kicker">Built &amp; Shared</p>
               <h1>
                 作品集<span>.</span>
               </h1>
-              <p className="projects-hero-lead">沉淀可复用的开源脚手架与个人工具，保持克制与开箱即用。</p>
+              <p className="projects-hero-lead">一些写给自己、也顺手开源的项目与工具。</p>
             </EditorialReveal>
 
             <EditorialReveal delay={0.12} y={12} className="projects-hero-actions">
@@ -65,7 +65,7 @@ export default async function ProjectsPage() {
           </span>
           <div className="heatmap-metric-value-row">
             <strong className="heatmap-metric-primary">{String(projects.length).padStart(2, '0')}</strong>
-            <span className="heatmap-range">STARTER TEMPLATES</span>
+            <span className="heatmap-range">OPEN SOURCE</span>
           </div>
         </div>
 
@@ -92,7 +92,7 @@ export default async function ProjectsPage() {
             <span>DOMAINS · 技术方向</span>
           </span>
           <div className="heatmap-metric-value-row">
-            <strong className="heatmap-metric-value">AI 后端 · 跨端应用</strong>
+            <strong className="heatmap-metric-value">AI · 后端 · 跨端</strong>
             <a
               href="https://github.com/DimplesY"
               target="_blank"
@@ -172,7 +172,7 @@ export default async function ProjectsPage() {
 
       {/* 4. 底部极简留白延展 */}
       <section className="projects-closing" aria-label="更多开源动态">
-        <p className="projects-closing-text">更多开源模板与实验项目持续更新中</p>
+        <p className="projects-closing-text">更多项目持续打磨中</p>
         <a
           href="https://github.com/DimplesY"
           target="_blank"

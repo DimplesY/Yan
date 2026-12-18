@@ -48,6 +48,19 @@ export const PORTFOLIO_PROJECTS: ProjectItem[] = [
     stack: ['uni-app', 'Vue 3', 'TypeScript', 'UnoCSS', 'Vite'],
     quickStartCommand: 'npx degit DimplesY/uniapp-unocss-starter my-project',
   },
+  {
+    slug: 'mcp-gateway',
+    index: '03',
+    name: 'mcp-gateway',
+    category: 'AI INFRA',
+    repoOwner: 'DimplesY',
+    repoName: 'mcp-gateway',
+    repoUrl: 'https://github.com/DimplesY/mcp-gateway',
+    language: 'Go',
+    summary: '单二进制、零依赖的 MCP 聚合网关，统一聚合 stdio / HTTP / SSE 下游服务，内置安全护栏与审计日志。',
+    stack: ['Go', 'MCP', 'mcp-go', 'Streamable HTTP', 'SSE'],
+    quickStartCommand: 'go install github.com/DimplesY/mcp-gateway/cmd/gateway@latest',
+  },
 ]
 
 export function parseGitHubRepoStatsHtml(html: string): GitHubRepoStats | null {
